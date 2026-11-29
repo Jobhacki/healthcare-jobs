@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>62,866</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>65,142</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 08:17 UTC</sub>
+<sub>Snapshot 2026-11-29 12:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,12 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**62,866 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 08:17 UTC.** Apply links go to the employer's career page or hiring system.
+**65,142 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Pharmacy Manager | Walmart | (USA) TX AUSTIN 05317 WM SUPERCENTER |  | 2026-11-29 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-AUSTIN-05317-WM-SUPERCENTER/Pharmacy-Manager_R-2686132) |
 | Pharmacy Technician | CVS Health | NJ - Malaga |  | 2026-11-29 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NJ---Malaga/Pharmacy-Technician_R1116066) |
 | Pharmacy Technician | CVS Health | NJ - Leonia |  | 2026-11-29 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NJ---Leonia/Pharmacy-Technician_R1116344) |
 | Pharmacy Technician | CVS Health | MN - Forest Lake |  | 2026-11-29 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MN---Forest-Lake/Pharmacy-Technician_R1116213) |
@@ -83,7 +84,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Phlebotomist | brownhealth | Rhode Island Hospital |  | 2026-11-28 | [Apply](https://brownhealth.wd12.myworkdayjobs.com/en-US/external_careers/job/Rhode-Island-Hospital/Phlebotomist_JR-116099) |
 | RN Med/Surg 5C Ortho/Surgical Care- New Grads May Apply | honorhealth |  |  | 2026-11-28 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Center---9003-E-Shea-Blvd-Scottsdale-AZ-85260/RN-Med-Surg-5C-Ortho-Surgical-Care--New-Grads-May-Apply_JR14033) |
 | Clinical Educator | freseniusmedicalcare | Voorhees, NJ |  | 2026-11-28 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Voorhees-NJ/Clinical-Educator_R0272042) |
-| Pharmacy Tech Certified Sam's | Walmart | (USA) MO COLUMBIA 08163 SAM'S CLUB |  | 2026-11-28 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MO-COLUMBIA-08163-SAMS-CLUB/Pharmacy-Tech-Certified-Sam-s_R-2723568) |
 | Sr. Clinical Trial Associate | icon | US, Blue Bell (ICON) |  | 2026-11-28 | [Apply](https://icon.wd3.myworkdayjobs.com/en-US/broadbean_external/job/US-Blue-Bell-ICON/Sr-Clinical-Trial-Associate_JR165196) |
 | Medical Assistant Palliative Care | bhs | Paducah, KY |  | 2026-11-28 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Paducah-KY/Medical-Assistant-Palliative-Care_R26110118) |
 | Medical Assistant OBGYN | bhs | Paducah, KY |  | 2026-11-28 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Paducah-KY/Medical-Assistant-OBGYN_R26110141) |
@@ -155,6 +155,9 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Medical Assistant (Eyecare) - Training Provided, Full-Time | ecpcareers | Monfort Heights, OH |  | 2026-11-27 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8964307002) |
 | Dental Hygienist (Welcoming Bonus) | dental365 | Stamford, Connecticut, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/dental365/jobs/8218468003) |
 | Pharmacist | curaleaf | 3633 N Thanksgiving Way Lehi, UT |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/curaleaf/jobs/8964151002) |
+| Licensed Social Worker (LSW) - Outpatient practice | lifestance | Riverton, UT | $75k-106k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/lifestance/0485e205-d050-4edc-8a11-c18daec56b7a) |
+| Licensed Mental Health Therapist (LCSW, LMFT or CMHC) - Outpatient | lifestance | Draper, UT | $75k-106k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/lifestance/b9200f66-84dd-4713-8f8b-141da98d49c6) |
+| Licensed Clinical Social Worker (LCSW) - Outpatient practice | lifestance | Pleasant Grove, UT | $75k-106k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/lifestance/d4e6a4d3-7135-420f-a141-08a3eb4d53e9) |
 | Enrollment Clinician | adamsclinical | Dallas, TX |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/adamsclinical/jobs/4525222009) |
 | Clinical Nurse / ICU | msk | New York, NY |  | 2026-11-27 | [Apply](https://msk.wd108.myworkdayjobs.com/en-US/mskcc_careers_primary/job/New-York-NY/Clinical-Nurse---ICU_104159) |
 | Onsite Instructor, Prelicensure Clinical - Dallas, TX - Part Time | wgu | Dallas, TX |  | 2026-11-27 | [Apply](https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Dallas-TX/Onsite-Instructor--Prelicensure-Clinical---Dallas--TX---Part-Time_JR-026713) |
@@ -167,14 +170,8 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Home Care Physical Therapist- Part Time (Ocean County) | USPhysicalTherapy2 | Toms River, NJ, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017113486) |
 | Occupational Therapist I - Inpatient Rehab & Acute Care Units | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017113296) |
 | Part Time Care Coordinator - Long Island - Merrick | bondvet | Long Island, NY |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/bondvet/jobs/6270732004) |
-| Registered Begavioral Technician (RBT) | Apexaba | Mebane, NC | $24-28/hr | 2026-11-26 | [Apply](https://jobs.lever.co/apexaba/a0aa792f-3ad7-4abf-a63a-e019802021c9) |
-| Registered Begavioral Technician (RBT) | Apexaba | Lumberton, NC | $24-28/hr | 2026-11-26 | [Apply](https://jobs.lever.co/apexaba/72e4f269-c693-447f-a99a-02218b2b717f) |
-| Registered Begavioral Technician (RBT) | Apexaba | Greenville, NC | $24-28/hr | 2026-11-26 | [Apply](https://jobs.lever.co/apexaba/56c8a542-69fc-481e-a198-6889498b92ef) |
 | Radiologic Technologist | gohealthuc | Mechanicsburg - Mechanicsburg, PA |  | 2026-11-26 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Mechanicsburg---Mechanicsburg-PA/Radiologic-Technologist_JR113369) |
 | Radiologic Technologist | gohealthuc | Carlisle - Carlisle, PA |  | 2026-11-26 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Carlisle---Carlisle-PA/Radiologic-Technologist_JR113370) |
-| Bilingual Patient Coordinator (English & Spanish) | Community Clinic | Pea Ridge, AR, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=102b6d5e-4045-46b7-a5d5-3dfdcf08d104&ccId=19000101_000001&jobId=635587&lang=en_US&source=CC2) |
-| Bilingual Medical Assistant (Spanish/English) | Community Clinic | Pea Ridge, AR, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=102b6d5e-4045-46b7-a5d5-3dfdcf08d104&ccId=19000101_000001&jobId=635588&lang=en_US&source=CC2) |
-| Medical Assistant (Bilingual English & Spanish) | Community Clinic | Siloam Springs, AR, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=102b6d5e-4045-46b7-a5d5-3dfdcf08d104&ccId=19000101_000001&jobId=635589&lang=en_US&source=CC2) |
 | RBT / ABA Therapist: In-Home, Bronx, NY (10462) | oosmanagementcorp | Bronx, New York (10462) |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524962009) |
 | RBT / ABA Therapist: Center-Based & In-Home, Bayside, Queens NY | oosmanagementcorp | Bayside, Queens (11364) |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524956009) |
 | Senior Director, Clinical Operations Excellence | dynetherapeutics | Waltham, MA |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/dynetherapeutics/jobs/6271492004) |
@@ -205,6 +202,9 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Physical Therapist Assistant (PTA) | pacs |  |  | 2026-11-26 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/San-Francisco-Post-Acute/Physical-Therapist-Assistant--PTA-_JR191315) |
 | CNA | pacs |  |  | 2026-11-26 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/Mountain-View-Post-Acute---WA/CNA_JR189241) |
 | Physician / General Radiation Oncologist / Clarion Hospital / WVU Medicine | WVU Medicine | Clarion PA Region |  | 2026-11-26 | [Apply](https://wvumedicine.wd1.myworkdayjobs.com/en-US/WVUH/job/Clarion-PA-Region/Physician---General-Radiation-Oncologist---Clarion-Hospital---WVU-Medicine_JR26-51065) |
+| Physician / Radiation Oncologist / Butler Memorial Hospital | WVU Medicine | Butler PA Region |  | 2026-11-26 | [Apply](https://wvumedicine.wd1.myworkdayjobs.com/en-US/WVUH/job/Butler-PA-Region/Physician---Radiation-Oncologist---Butler-Memorial-Hospital_JR26-51067-1) |
+| Physician / Hematology Oncology - Butler Memorial Hospital | WVU Medicine | Butler PA Region |  | 2026-11-26 | [Apply](https://wvumedicine.wd1.myworkdayjobs.com/en-US/WVUH/job/Butler-PA-Region/Physician---Hematology-Oncology---Butler-Memorial-Hospital_JR26-51068) |
+| Patient Services Assistant / Occupational Medicine / PRN | Avera Health | Aberdeen, SD |  | 2026-11-26 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Aberdeen-SD/Patient-Services-Assistant---Occupational-Medicine---PRN_R-260032146) |
 <!-- JOBS_TABLE_END -->
 
 <details>
