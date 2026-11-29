@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-healthcare-jobs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-healthcare-jobs-light.svg"><img alt="Healthcare jobs: JobHacki job list, last updated on Nov 28, 2026" src="assets/dist/hero-healthcare-jobs-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-healthcare-jobs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-healthcare-jobs-light.svg"><img alt="Healthcare jobs: JobHacki job list, last updated on Nov 29, 2026" src="assets/dist/hero-healthcare-jobs-dark.svg" width="100%"></picture>
 
 <a href="#open-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/btn-primary-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/btn-primary-light.svg"><img alt="See the jobs" src="assets/dist/btn-primary-dark.svg" width="340"></picture></a>
 
@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>64,989</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-28</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>65,443</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-28 20:17 UTC</sub>
+<sub>Snapshot 2026-11-29 00:18 UTC</sub>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 **Hi, I'm Sophia, JobHacki's AI assistant. Pick a list, inspect a role, and follow its employer link.**
 
-Explore clinical, caregiving, and medical office roles in this fresh slice of jobs taken from employers' own hiring systems. Updated Nov 28, 2026.
+Explore clinical, caregiving, and medical office roles in this fresh slice of jobs taken from employers' own hiring systems. Updated Nov 29, 2026.
 
 [Back to all 12 lists](https://github.com/Jobhacki/jobs)
 
@@ -50,15 +50,17 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**64,989 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-28 20:17 UTC.** Apply links go to the employer's career page or hiring system.
+**65,443 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 00:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Pharmacy Technician | CVS Health | GA - Bainbridge |  | 2026-11-29 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/GA---Bainbridge/Pharmacy-Technician_R1116211) |
+| Pharmacy Technician | CVS Health | IN - Carmel |  | 2026-11-29 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IN---Carmel/Pharmacy-Technician_R1116266) |
+| Pharmacy Technician | CVS Health | IN - Boonville |  | 2026-11-29 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IN---Boonville/Pharmacy-Technician_R1116110) |
+| Assistant Manager Trainee (7044 - Geiger Heights/Medical Lake) | Domino's | Spokane, WA, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136319) |
+| Home Health Subject Matter Expert | rogerhealthcare | Remote | $50-100/hr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/rogerhealthcare/4eab3246-bdf9-4905-99fe-4997321807e0) |
 | Donor Center Phlebotomist | americanredcross | Missoula, MT |  | 2026-11-28 | [Apply](https://americanredcross.wd1.myworkdayjobs.com/en-US/american_red_cross_careers/job/Missoula-MT/Donor-Center-Phlebotomist_RC92804-1) |
-| Pharmacy Technician | CVS Health | MN - Otsego |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MN---Otsego/Pharmacy-Technician_R1116097) |
-| Pharmacy Technician | CVS Health | 3 Locations |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NJ---Tabernacle/Pharmacy-Technician_R1098254) |
-| Pharmacy Technician | CVS Health | NY - Cobleskill |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NY---Cobleskill/Pharmacy-Technician_R1116047) |
 | Certified Nursing Assistant | TheracareINC | Indianapolis, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164132639) |
 | Certified Nursing Assistant | TheracareINC | Hope, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164132484) |
 | BNA/CNA Training Class - December 2026 | TheracareINC | Culver, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164133019) |
@@ -84,6 +86,17 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Patient Access Representative / Broadway Children's Clinic / 40 hrs/wk | Sanford Health | ND, Fargo |  | 2026-11-28 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/ND-Fargo/Patient-Access-Representative---Broadway-Children-s-Clinic---40-hrs-wk_R-0282692-1) |
 | Phlebotomist | Labcorp | Clover SC |  | 2026-11-28 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Clover-SC/Phlebotomist_2641033) |
 | Service Representative / Medical Courier | Labcorp | Corpus Christi TX |  | 2026-11-28 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Corpus-Christi-TX/Service-Representative---Medical-Courier_2633443-1) |
+| Team Leader-Diagnostic Radiology-Full Time Day | Danbury Hospital | Danbury, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/o4TZAfwg) |
+| Specimen Procurement Technician 1 - FT - Day/Eve - Danbury | Danbury Hospital | Danbury, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/ozhIAfwS) |
+| Specimen Procurement Technician 1 - FT - Day/Eve - Danbury | Danbury Hospital | Danbury, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/o5mHAfws) |
+| Medical Technologist I - FT - Day/Eve - Norwalk | Norwalk Hospital Association | Norwalk, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/ozd5Afwb) |
+| Lab Technical Asst/Phlebotomy 1 - PRN - Eve/Night - Norwalk | Norwalk Hospital Association | Norwalk, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oJh4Afwo) |
+| Emergency Medical Technician - Eve/Night - Norwalk | Norwalk Hospital Association | Norwalk, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/olL5Afwv) |
+| Diagnostic X-Ray Technologist-Per Diem- Day | Putnam Hospital Center | Carmel, NY, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oEARAfwp) |
+| Behavioral Health Technician Full-time- hiring for all shifts | Arbor Wellness | Brentwood, TN |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4424265) |
+| Licensed Mental Health Clinician | Weekday AI | US |  | 2026-11-27 | [Apply](https://apply.workable.com/j/73729A6B85) |
+| Critical Care Physician, AI Expert | Weekday AI | US |  | 2026-11-27 | [Apply](https://apply.workable.com/j/DCBCB08530) |
+| Clinical Psychologist | Weekday AI | US |  | 2026-11-27 | [Apply](https://apply.workable.com/j/CC08C70319) |
 | RADIATION THERAPIST - FULL TIME | WATSON CLINIC | Lakeland, FL |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685944) |
 | LPN SPECIALIST SPECIALIST FLOAT OR MEDICAL ASSISTANT SPECIALIST FLOAT - FULL TI... | WATSON CLINIC | Lakeland, FL |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4686085) |
 | Radiologic Technologist: CT $80hr - FlexStaff | Northwell Health | Staten Island, Richmond, United States |  | 2026-11-27 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205275) |
@@ -91,6 +104,8 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Associate Patient Access Services Representative-Westbury | Northwell Health | Westbury, Nassau, United States |  | 2026-11-27 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201481) |
 | Medical Assistant | Playground Management | Raeford, NC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695659) |
 | Patient Account Representative | Playground Management | Laurinburg, NC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681421) |
+| Per Diem Digital Clinician / MD/DO (TX License) | galileo | Remote, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/galileo/jobs/8964387002) |
+| Per Diem Digital Clinician / MD/DO (TN License) | galileo | Remote, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/galileo/jobs/8964386002) |
 | Certified Nursing Assistant - 7am to 7pm - Full Time \*Sign -On Bonus\* | Presbyterian Communities of South Carolina | Summerville, SC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695737) |
 | Physical Therapy Technician - PRN - Northwest Arkansas | urpt | Rogers, AR |  | 2026-11-27 | [Apply](https://yourfuture.urpt.com/job/5310908007/?gh_jid=5310908007) |
 | Physical Therapy Technician - PRN | urpt | Whitehouse, TN |  | 2026-11-27 | [Apply](https://yourfuture.urpt.com/job/5295920007/?gh_jid=5295920007) |
@@ -125,6 +140,7 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Personal Care Specialist (Full Time), Durango | greenthumbindustries | Las Vegas, Nevada, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8406850) |
 | Certified Medical Assistant - Family Practice Clinic | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017115576) |
 | Certified Medical Assistant - Family Practice Clinic | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017115626) |
+| Per Diem Digital Clinician / MD/DO (GA License) | galileo | Remote, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/galileo/jobs/8964371002) |
 | Medical Receptionist / Patient Coordinator - Full-Time | ecpcareers | Mt. Carmel, OH |  | 2026-11-27 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8964319002) |
 | Medical Assistant (Ophthalmic Technician) - Urgent Eye Care - Full-Time | ecpcareers | Blue Ash, OH |  | 2026-11-27 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8964293002) |
 | Medical Assistant (Eyecare) - Training Provided, Full-Time | ecpcareers | Monfort Heights, OH |  | 2026-11-27 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8964307002) |
@@ -142,6 +158,7 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Home Care Physical Therapist- Part Time (Ocean County) | USPhysicalTherapy2 | Toms River, NJ, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017113486) |
 | Occupational Therapist I - Inpatient Rehab & Acute Care Units | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017113296) |
 | Part Time Care Coordinator - Long Island - Merrick | bondvet | Long Island, NY |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/bondvet/jobs/6270732004) |
+| Medical Assistant | dozee | Dallas/Fort Worth, Texas |  | 2026-11-26 | [Apply](https://jobs.lever.co/dozee/adb3faa0-a0ba-4a61-ae7e-ffceaf406a21) |
 | Radiologic Technologist | gohealthuc | Mechanicsburg - Mechanicsburg, PA |  | 2026-11-26 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Mechanicsburg---Mechanicsburg-PA/Radiologic-Technologist_JR113369) |
 | Radiologic Technologist | gohealthuc | Carlisle - Carlisle, PA |  | 2026-11-26 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Carlisle---Carlisle-PA/Radiologic-Technologist_JR113370) |
 | RBT / ABA Therapist: In-Home, Bronx, NY (10462) | oosmanagementcorp | Bronx, New York (10462) |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524962009) |
@@ -152,7 +169,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Junior Public Health Nurse, Bureau of School Health | City of New York | Long Island City, NY, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103356) |
 | Junior Public Health Nurse, Bureau of School Health | City of New York | Long Island City, NY, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103616) |
 | Patient Experience Coordinator (Onsite), Front Office Avondale Clinic | bcbsaz | Prosano Avondale 9321 West Thomas Rd Phoenix, AZ 85037 |  | 2026-11-26 | [Apply](https://bcbsaz.wd1.myworkdayjobs.com/en-US/bcbsazcareers/job/Prosano-Avondale-9321-West-Thomas-Rd-Phoenix-AZ-85037/Patient-Experience-Coordinator--Onsite---Front-Office-Avondale-Clinic_R6363) |
-| PHLEBOTOMIST PT | A-Team Solutions LLC | Daytona Beach, FL, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eb23e9d0-0921-458b-9544-adc0f893a19b&ccId=19000101_000001&jobId=585933&lang=en_US&source=CC2) |
 | Grad Intern - Global Medical Affairs Thoracic Oncology (Summer 2027) | amgen | United States - Remote |  | 2026-11-26 | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/United-States---Remote/Grad-Intern---Global-Medical-Affairs-Thoracic-Oncology--Summer-2027-_R-261965) |
 | Clinic Medical Assistant (MA-C) - Orthopedics - Full Time (40 hours/week) | KittitasValleyHealthcare | Ellensburg, WA, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000163776495) |
 | Front Line(08870) - 2410 DeKalb Medical Pkwy | Domino's | Lithonia, GA, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000163790890) |
@@ -184,27 +200,11 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Advanced Practice Clinician/RNFA for Cardiac Surgery | Jefferson Health | Northeast Philadelphia, PA |  | 2026-11-26 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Northeast-Philadelphia-PA/Advanced-Practice-Clinician-RNFA-for-Cardiac-Surgery_REQ-0040277) |
 | Remote Optometrist | National Vision | Roseville, MN, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000163775064) |
 | Remote Optometrist | National Vision | Stratford, CT, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000163775699) |
-| CLINICAL CARE MANAGER / RN | Catholic Health Services | Catholic Hospice Inc. |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1974711) |
-| Rooming Medical Assistant | Family Health Medical Services | JAMESTOWN, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694627) |
-| In Home Caregiver | Kennedy Care | New Baltimore, MI |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691721) |
-| In Home Caregiver - 12 Hour Shifts | Kennedy Care | Shelby Township, MI |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694403) |
-| Medical Assistant | Valor Healthcare, Inc. | San Antonio, TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692969) |
-| Pharmacist - Inpatient | Valor Healthcare, Inc. | Bethesda, MD |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694582) |
-| Clinical Medical Assistant | Proco LLC | Atlanta, GA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4428477) |
-| Radiology Technologist (Part-Time) | Orthopaedic & Spine Center of the Rockies PC | Longmont, CO |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694838) |
-| Medical Assistant - Pediatrics | Family Health Centers of Southwest Florida I... | Bonita Springs, FL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693998) |
-| Medical Assistant - Pediatrics | Family Health Centers of Southwest Florida I... | Port Charlotte, FL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694008) |
-| Medical Assistant - Women's Health | Family Health Centers of Southwest Florida I... | Fort Myers, FL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694016) |
-| Radiology Clerk | Cibola General Hospital | Grants, NM |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689789) |
-| Occupational Therapist - Therapeutic Day School | Heartspring | Wichita, KS |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694874) |
-| RADIOLOGY TECH - PRN | TYLER HOLMES MEMORIAL HOSPITAL | Winona, MS |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4635388) |
-| Pre/Post OP RN | Medical Associates | Dubuque, IA, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/mahealthcare/job/omW9BfwM) |
-| Mental Health Clinician- Hybrid + $1,500 sign on bonus! | VOAMASS | Taunton, MA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694085) |
-| Licensed Clinical Social Worker | Southern Humboldt Community Healthcare Distr... | Garberville, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692932) |
-| Medical Management Examiner | Auxiant | Cedar Rapids, IA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694829) |
-| Physical Therapist (PT) - Outpatient Orthopedics | Mountain Land Physical Therapy Partners | Kuna, ID |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694046) |
-| Physical Therapist Assistant | Mountain Land Physical Therapy Partners | Taylorsville, UT |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694729) |
-| Physical Therapist - Outpatient Orthopedics | Mountain Land Physical Therapy Partners | Caldwell, ID |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694935) |
+| Vascular Surgery Physician Assistant | Nuvance Health Med Practice CT | Norwalk, CT, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/nuvance/job/oLwrAfw2) |
+| Medical Practice Patient Representative - Primary Care- Arbor - Wilton, CT | Nuvance Health Med Practice CT | Wilton, CT, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/nuvance/job/o8n6AfwV) |
+| Medical Assistant | Nuvance Health Med Practice PC | Poughkeepsie, NY, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/nuvance/job/oE40Afw2) |
+| CT Technologist-Full Time-Evening | Northern Dutchess Hospital | Rhinebeck, NY, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/nuvance/job/ou7ZAfwU) |
+| Nursing Assistant | Collingsworth General Hospital | Wellington, TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4488783) |
 <!-- JOBS_TABLE_END -->
 
 <details>
