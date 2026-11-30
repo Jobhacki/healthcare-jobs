@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>62,916</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>62,311</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 00:19 UTC</sub>
+<sub>Snapshot 2026-11-30 04:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,16 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**62,916 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 00:19 UTC.** Apply links go to the employer's career page or hiring system.
+**62,311 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Nationwide Full-Time Traveling Phlebotomist | Examinetics | Los Angeles, CA, US |  | 2026-11-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ac38df5-d1f7-4de6-a7ad-54ba83b7bb6d&ccId=19000101_000001&jobId=752721&lang=en_US&source=CC2) |
+| Patient Care Technician- PCT- Training Provided | freseniusmedicalcare | Upper Darby, PA |  | 2026-11-30 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Upper-Darby-PA/Patient-Care-Technician--PCT--Training-Provided_R0276895) |
+| In-Home Physician Part Time -Portland | CVS Health | WA - Vancouver |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/WA---Vancouver/In-Home-Physician-Part-Time--Portland_R1113354) |
+| Assistant Clinical Director | USPhysicalTherapy2 | Mohegan Lake, NY, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017121606) |
+| Behavior Technician (BT) / Registered Behavior Technician (RBT) | Finni Health | Middleton, Idaho | $18-25/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/finni-health/3571229f-6b72-4bbb-959b-af70fbbb3bcc) |
 | Practice Operations Intern - MCW Medical Group | mcw | Milwaukee, WI |  | 2026-11-30 | [Apply](https://mcw.wd503.myworkdayjobs.com/en-US/externalcareers/job/Milwaukee-WI/Practice-Operations-Intern---MCW-Medical-Group_JR104362) |
 | CNA - FT - H | pacs |  |  | 2026-11-30 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/San-Diego-Post-Acute/CNA---FT---H_JR191469) |
 | Pharmacy Manager | Walmart | (USA) TX FORT WORTH 02978 WM SUPERCENTER |  | 2026-11-30 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-FORT-WORTH-02978-WM-SUPERCENTER/Pharmacy-Manager_R-2722676-1) |
@@ -62,7 +67,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | (USA) Pharmacy Manager - $50,000 Sign On Bonus Available | Walmart | (USA) MI PORTAGE 05280 WM SUPERCENTER |  | 2026-11-30 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MI-PORTAGE-05280-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Manager_R-2592737-1) |
 | In-Home Physician Full Time -Kennewick | CVS Health | WA - Kennewick |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/WA---Kennewick/In-Home-Physician-Full-Time--Kennewick_R1113297) |
 | In-Home Physician Full Time -Portland | CVS Health | WA - Vancouver |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/WA---Vancouver/In-Home-Physician-Full-Time--Portland_R1113353) |
-| In-Home Physician Part Time -Mount Vernon | CVS Health | WA - Mount Vernon |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/WA---Mount-Vernon/In-Home-Physician-Part-Time--Mount-Vernon_R1113314) |
 | Medical Assistant Outpatient Oncology Bilingual | theoncologyinstitute | Port Richey, Florida, United States |  | 2026-11-29 | [Apply](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/7909056003) |
 | Medical Assistant Outpatient Oncology Bilingual | theoncologyinstitute | Brandon, Florida, United States |  | 2026-11-29 | [Apply](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8211346003) |
 | Certified Nursing Assistant - CNA/STNA | otterbein | Marblehead, Ohio |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/otterbein/jobs/8218911003?gh_jid=8218911003) |
@@ -99,9 +103,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | RN Med/Surg 5C Ortho/Surgical Care- New Grads May Apply | honorhealth |  |  | 2026-11-28 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Center---9003-E-Shea-Blvd-Scottsdale-AZ-85260/RN-Med-Surg-5C-Ortho-Surgical-Care--New-Grads-May-Apply_JR14033) |
 | Clinical Educator | freseniusmedicalcare | Voorhees, NJ |  | 2026-11-28 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Voorhees-NJ/Clinical-Educator_R0272042) |
 | Sr. Clinical Trial Associate | icon | US, Blue Bell (ICON) |  | 2026-11-28 | [Apply](https://icon.wd3.myworkdayjobs.com/en-US/broadbean_external/job/US-Blue-Bell-ICON/Sr-Clinical-Trial-Associate_JR165196) |
-| Medical Assistant Palliative Care | bhs | Paducah, KY |  | 2026-11-28 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Paducah-KY/Medical-Assistant-Palliative-Care_R26110118) |
-| Medical Assistant OBGYN | bhs | Paducah, KY |  | 2026-11-28 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Paducah-KY/Medical-Assistant-OBGYN_R26110141) |
-| Medical Assistant Family Practice | bhs | Elizabethtown, KY |  | 2026-11-28 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Elizabethtown-KY/Medical-Assistant-Family-Practice_R26110376) |
 | Patient Coordinator | aspendental | Happy Valley, Oregon |  | 2026-11-28 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Happy-Valley-Oregon/Patient-Coordinator_R2026-014616) |
 | Dental Assistant - Entry Level | aspendental | Gresham, Oregon |  | 2026-11-28 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Gresham-Oregon/Dental-Assistant---Entry-Level_R2026-014617) |
 | Phlebotomist | Labcorp | Clover SC |  | 2026-11-28 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Clover-SC/Phlebotomist_2641033) |
@@ -180,10 +181,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Part Time Care Coordinator - Long Island - Merrick | bondvet | Long Island, NY |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/bondvet/jobs/6270732004) |
 | Certified Nursing Aide (CNA) – Pediatric Home Health | Angels of Care Pediatric Home Health | LaFayette, GA, United States |  | 2026-11-26 | [Apply](https://jobs.jobvite.com/angelsofcare/job/oZm9BfwP) |
 | Emergency Medical Technician (EMT) – Prescribed Pediatric Extended Care (PPEC) | Angels of Care Pediatric Home Health | Titusville, FL, United States |  | 2026-11-26 | [Apply](https://jobs.jobvite.com/angelsofcare/job/otn9Bfwk) |
-| Clinical Psychologist (San Jose, CA, United States) | Intellect | San Jose, California, US |  | 2026-11-26 | [Apply](https://apply.workable.com/j/C1EDFCA334) |
-| Registered Begavioral Technician (RBT) | Apexaba | Mebane, NC | $24-28/hr | 2026-11-26 | [Apply](https://jobs.lever.co/apexaba/a0aa792f-3ad7-4abf-a63a-e019802021c9) |
-| Registered Begavioral Technician (RBT) | Apexaba | Lumberton, NC | $24-28/hr | 2026-11-26 | [Apply](https://jobs.lever.co/apexaba/72e4f269-c693-447f-a99a-02218b2b717f) |
-| Registered Begavioral Technician (RBT) | Apexaba | Greenville, NC | $24-28/hr | 2026-11-26 | [Apply](https://jobs.lever.co/apexaba/56c8a542-69fc-481e-a198-6889498b92ef) |
 | Radiologic Technologist | gohealthuc | Mechanicsburg - Mechanicsburg, PA |  | 2026-11-26 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Mechanicsburg---Mechanicsburg-PA/Radiologic-Technologist_JR113369) |
 | Radiologic Technologist | gohealthuc | Carlisle - Carlisle, PA |  | 2026-11-26 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Carlisle---Carlisle-PA/Radiologic-Technologist_JR113370) |
 | RBT / ABA Therapist: In-Home, Bronx, NY (10462) | oosmanagementcorp | Bronx, New York (10462) |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524962009) |
@@ -205,6 +202,9 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Patient Coordinator | akumincorp | 2 Locations |  | 2026-11-26 | [Apply](https://akumincorp.wd5.myworkdayjobs.com/en-US/akumincareers/job/Brandon-FL/Patient-Coordinator_2026-8812) |
 | Patient Coordinator - Bilingual | akumincorp | Kissimmee, FL |  | 2026-11-26 | [Apply](https://akumincorp.wd5.myworkdayjobs.com/en-US/akumincareers/job/Kissimmee-FL/Patient-Coordinator---Bilingual_2026-8822) |
 | Patient Coordinator | akumincorp | St. Petersburg, FL |  | 2026-11-26 | [Apply](https://akumincorp.wd5.myworkdayjobs.com/en-US/akumincareers/job/St-Petersburg-FL/Patient-Coordinator_2026-8847) |
+| Medication Tech (Med Tech) / Full-Time / 3 p.m. - 11 p.m. | harmonyseniorservices | McDonough, Georgia |  | 2026-11-26 | [Apply](https://harmonyseniorservices.wd108.myworkdayjobs.com/en-US/harmony_careers/job/McDonough-Georgia/Medication-Tech--Med-Tech----Full-Time---3-pm---11-pm_JR-005414) |
+| Pharmacy Technician Associate | allina | Allina Health Pharmacy Minneapolis Piper |  | 2026-11-26 | [Apply](https://allina.wd5.myworkdayjobs.com/en-US/external/job/Allina-Health-Pharmacy-Minneapolis-Piper/Pharmacy-Technician-Associate_R-0076858-1) |
+| Certified Pharmacy Technician – Retail | allina | Allina Health Pharmacy Minneapolis Piper |  | 2026-11-26 | [Apply](https://allina.wd5.myworkdayjobs.com/en-US/external/job/Allina-Health-Pharmacy-Minneapolis-Piper/Certified-Pharmacy-Technician---Retail_R-0076865) |
 <!-- JOBS_TABLE_END -->
 
 <details>
