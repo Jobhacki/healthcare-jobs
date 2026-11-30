@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>70,380</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>68,043</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 08:17 UTC</sub>
+<sub>Snapshot 2026-11-30 12:18 UTC</sub>
 
 </div>
 
@@ -50,17 +50,22 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**70,380 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 08:17 UTC.** Apply links go to the employer's career page or hiring system.
+**68,043 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Medical Assistant / Phlebotomist | Everleap Fertility | Stoneham, MA, US |  | 2026-11-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8802c141-7774-4099-8662-5e95ce71ab54&ccId=19000101_000001&jobId=968805&lang=en_US&source=CC2) |
+| Scheduling and Patient Services Lead - Movement Disorders Clinic, Albany | albanymed | 43 New Scotland Avenue Albany, NY 12208 |  | 2026-11-30 | [Apply](https://albanymed.wd5.myworkdayjobs.com/en-US/albany_med/job/43-New-Scotland-Avenue-Albany-NY-12208/Scheduling-and-Patient-Services-Lead---Movement-Disorders-Clinic--Albany_72305) |
+| Surgical Scheduler - Plastic Surgery | albanymed | 50 New Scotland Avenue Albany, NY 12208 |  | 2026-11-30 | [Apply](https://albanymed.wd5.myworkdayjobs.com/en-US/albany_med/job/50-New-Scotland-Avenue-Albany-NY-12208/Surgical-Scheduler---Plastic-Surgery_72367) |
+| Pharmacy Intern | CVS Health | 00918 - Connecticut CVS Pharmacy, L.L.C. |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/00918---Connecticut-CVS-Pharmacy-LLC/Pharmacy-Intern_R1117084) |
+| Pharmacy Intern | CVS Health | CA - Thousand Oaks |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CA---Thousand-Oaks/Pharmacy-Intern_R1117082) |
+| Pharmacy Intern | CVS Health | PA - King Of Prussia |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/PA---King-Of-Prussia/Pharmacy-Intern_R1117080) |
+| Phlebotomist | Labcorp | Poughkeepsie NY |  | 2026-11-30 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Poughkeepsie-NY/Phlebotomist_2629253) |
+| Phlebotomist | Labcorp | Rome NY |  | 2026-11-30 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Rome-NY/Phlebotomist_2639441) |
 | Advanced Practice Provider Oncology Fellowship, Hospice and Palliative Care | msk | New York, NY |  | 2026-11-30 | [Apply](https://msk.wd108.myworkdayjobs.com/en-US/mskcc_careers_primary/job/New-York-NY/Advanced-Practice-Provider-Oncology-Fellowship--Hospice-and-Palliative-Care_104521-1) |
 | ChristianaCare Body Imaging Radiologist - Hybrid - Newark, DE w/ uncapped incen... | christianacare | Newark, DE |  | 2026-11-30 | [Apply](https://christianacare.wd5.myworkdayjobs.com/en-US/cchs/job/Newark-DE/ChristianaCare-Body-Imaging-Radiologist---Hybrid---Newark--DE-w--uncapped-incentive----50k-sign-on-bonus_JR94314) |
 | Registration & Scheduler | honorhealth |  |  | 2026-11-30 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---6320-W-Union-Hills-Dr-Glendale-AZ-85308/Registration---Scheduler_JR13834) |
-| Pharmacy Intern | CVS Health | FL - Niceville |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Niceville/Pharmacy-Intern_R1117024) |
-| Pharmacy Intern | CVS Health | NC - Charlotte |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NC---Charlotte/Pharmacy-Intern_R1117034) |
-| Pharmacy Intern | CVS Health | MN - Mankato |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MN---Mankato/Pharmacy-Intern_R1117033) |
 | Patient Sitter | sanfranciscocampusforjewishliving | 302 Silver Ave. San Francisco, CA 94112 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4478763009) |
 | Patient Care Technician- PCT- Training Provided | freseniusmedicalcare | Upper Darby, PA |  | 2026-11-30 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Upper-Darby-PA/Patient-Care-Technician--PCT--Training-Provided_R0276895) |
 | Assistant Clinical Director | USPhysicalTherapy2 | Mohegan Lake, NY, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017121606) |
@@ -112,7 +117,7 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Patient Coordinator | aspendental | Happy Valley, Oregon |  | 2026-11-28 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Happy-Valley-Oregon/Patient-Coordinator_R2026-014616) |
 | Dental Assistant - Entry Level | aspendental | Gresham, Oregon |  | 2026-11-28 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Gresham-Oregon/Dental-Assistant---Entry-Level_R2026-014617) |
 | Phlebotomist | Labcorp | Clover SC |  | 2026-11-28 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Clover-SC/Phlebotomist_2641033) |
-| Service Representative / Medical Courier | Labcorp | Corpus Christi TX |  | 2026-11-28 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Corpus-Christi-TX/Service-Representative---Medical-Courier_2633443-1) |
+| Per Diem Physician's Assistant (PA), Emergency Dept. | Grace Cottage Family Health & Hospital | Townshend, VT |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695522) |
 | Registered Dietitian--OP | The Renfrew Center | Radnor, PA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695423) |
 | New Patient Coordinator II (Aurora) | Orthodontic Experts | Aurora, IL |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695432) |
 | New Patient Coordinator II (Mount Pleasant) | Orthodontic Experts | Mount Pleasant, WI |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695591) |
@@ -137,8 +142,8 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Associate Patient Access Services Representative-Westbury | Northwell Health | Westbury, Nassau, United States |  | 2026-11-27 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201481) |
 | Medical Assistant | Playground Management | Raeford, NC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695659) |
 | Patient Account Representative | Playground Management | Laurinburg, NC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681421) |
-| Director of Clinical Services (LPN/RN)(Full-Time) - Walnut Ridge | Navion Senior Solutions | Walnut Cove, North Carolina, US |  | 2026-11-27 | [Apply](https://apply.workable.com/j/BFCD5677F3) |
-| Back-end Medical Office Staff | NakedMD | Dallas, Texas, US |  | 2026-11-27 | [Apply](https://apply.workable.com/j/849668BCDA) |
+| Per Diem Digital Clinician / MD/DO (TX License) | galileo | Remote, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/galileo/jobs/8964387002) |
+| Per Diem Digital Clinician / MD/DO (TN License) | galileo | Remote, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/galileo/jobs/8964386002) |
 | Certified Nursing Assistant - 7am to 7pm - Full Time \*Sign -On Bonus\* | Presbyterian Communities of South Carolina | Summerville, SC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695737) |
 | Physical Therapy Technician - PRN - Northwest Arkansas | urpt | Rogers, AR |  | 2026-11-27 | [Apply](https://yourfuture.urpt.com/job/5310908007/?gh_jid=5310908007) |
 | Physical Therapy Technician - PRN | urpt | Whitehouse, TN |  | 2026-11-27 | [Apply](https://yourfuture.urpt.com/job/5295920007/?gh_jid=5295920007) |
@@ -152,6 +157,7 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Speech Language Pathologist, Home Health SLP | bayada | Denver, CO 80222 / 39.672486734 / -104.92707847 |  | 2026-11-27 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8964419002) |
 | Physical Therapist, PT - Home Health | bayada | Vail, AZ 85641 / 32.010446998 / -110.72436243 |  | 2026-11-27 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8964379002) |
 | Caregiver, Home Care | abricareinc | Licking, Missouri |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/abricareinc/jobs/4525297009) |
+| Full Time Licensed Dental Assistant (Sedation-Certified) | Paradigm Oral Health | Lakeville, MN, US |  | 2026-11-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d440142-9bea-47aa-bf93-d38fcb1973bd&ccId=19000101_000001&jobId=573682&lang=en_US&source=CC2) |
 | Medical Assistant / Surgical Oncology Office Practice / Westchester | msk | Westchester, NY |  | 2026-11-27 | [Apply](https://msk.wd108.myworkdayjobs.com/en-US/mskcc_careers_primary/job/Westchester-NY/Medical-Assistant---Surgical-Oncology-Office-Practice---Westchester_104042-1) |
 | Medical Assistant (Full Time) | schweigerderm | NY - Park Avenue Main |  | 2026-11-27 | [Apply](https://schweigerderm.wd12.myworkdayjobs.com/en-US/schweigercareers/job/NY---Park-Avenue-Main/Medical-Assistant--Full-Time-_R-2577) |
 | Pharmacy Technician | aoncology | US-FL-Cape Coral |  | 2026-11-27 | [Apply](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-FL-Cape-Coral/Pharmacy-Technician_JR7694) |
@@ -161,7 +167,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Occupational Therapist - Anderson Hospital - Weekend Option | easyservice | Cincinnati, OH |  | 2026-11-27 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Cincinnati-OH/Occupational-Therapist---Anderson-Hospital---Weekend-Option_R289933) |
 | Certified Surgical Technician (CST) - Inpatient Surgery - Mercy Health Outpatie... | easyservice | Cincinnati, OH |  | 2026-11-27 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Cincinnati-OH/Certified-Surgical-Technician--CST----Inpatient-Surgery---Mercy-Health-Outpatient-Pharmacy---Clermont_R290908) |
 | Peri-Operative Attendant - Recovery Room (PACU) - West Hospital | easyservice | Cincinnati, OH |  | 2026-11-27 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Cincinnati-OH/Peri-Operative-Attendant---Recovery-Room--PACU----West-Hospital_R291174) |
-| Phlebotomist | Labcorp | Camp Springs MD |  | 2026-11-27 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Camp-Springs-MD/Phlebotomist_2641109-1) |
 | Physical Therapy Assistant (PTA) - Home Health - PRN | vitalcaringgroup | Gulfport, Mississippi, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4518946009) |
 | Hospice Certified Nursing Assistant (CNA) | optimalcare | Wayne County, MI |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/optimalcare/jobs/5493729008) |
 | Home Health Client Support Executive | optimalcare | Carmel, Indiana |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/optimalcare/jobs/5486705008) |
@@ -170,14 +175,12 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Personal Care Specialist (Full Time), Durango | greenthumbindustries | Las Vegas, Nevada, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8406850) |
 | Certified Medical Assistant - Family Practice Clinic | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017115576) |
 | Certified Medical Assistant - Family Practice Clinic | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017115626) |
+| Per Diem Digital Clinician / MD/DO (GA License) | galileo | Remote, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/galileo/jobs/8964371002) |
 | Medical Receptionist / Patient Coordinator - Full-Time | ecpcareers | Mt. Carmel, OH |  | 2026-11-27 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8964319002) |
 | Medical Assistant (Ophthalmic Technician) - Urgent Eye Care - Full-Time | ecpcareers | Blue Ash, OH |  | 2026-11-27 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8964293002) |
 | Medical Assistant (Eyecare) - Training Provided, Full-Time | ecpcareers | Monfort Heights, OH |  | 2026-11-27 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8964307002) |
 | Dental Hygienist (Welcoming Bonus) | dental365 | Stamford, Connecticut, United States |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/dental365/jobs/8218468003) |
 | Pharmacist | curaleaf | 3633 N Thanksgiving Way Lehi, UT |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/curaleaf/jobs/8964151002) |
-| Licensed Social Worker (LSW) - Outpatient practice | lifestance | Riverton, UT | $75k-106k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/lifestance/0485e205-d050-4edc-8a11-c18daec56b7a) |
-| Licensed Mental Health Therapist (LCSW, LMFT or CMHC) - Outpatient | lifestance | Draper, UT | $75k-106k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/lifestance/b9200f66-84dd-4713-8f8b-141da98d49c6) |
-| Licensed Clinical Social Worker (LCSW) - Outpatient practice | lifestance | Pleasant Grove, UT | $75k-106k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/lifestance/d4e6a4d3-7135-420f-a141-08a3eb4d53e9) |
 | Enrollment Clinician | adamsclinical | Dallas, TX |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/adamsclinical/jobs/4525222009) |
 | Clinical Nurse / ICU | msk | New York, NY |  | 2026-11-27 | [Apply](https://msk.wd108.myworkdayjobs.com/en-US/mskcc_careers_primary/job/New-York-NY/Clinical-Nurse---ICU_104159) |
 | Onsite Instructor, Prelicensure Clinical - Dallas, TX - Part Time | wgu | Dallas, TX |  | 2026-11-27 | [Apply](https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Dallas-TX/Onsite-Instructor--Prelicensure-Clinical---Dallas--TX---Part-Time_JR-026713) |
@@ -192,11 +195,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Part Time Care Coordinator - Long Island - Merrick | bondvet | Long Island, NY |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/bondvet/jobs/6270732004) |
 | Certified Nursing Aide (CNA) – Pediatric Home Health | Angels of Care Pediatric Home Health | LaFayette, GA, United States |  | 2026-11-26 | [Apply](https://jobs.jobvite.com/angelsofcare/job/oZm9BfwP) |
 | Emergency Medical Technician (EMT) – Prescribed Pediatric Extended Care (PPEC) | Angels of Care Pediatric Home Health | Titusville, FL, United States |  | 2026-11-26 | [Apply](https://jobs.jobvite.com/angelsofcare/job/otn9Bfwk) |
-| Certified Home Health Aide or PCA - Eastern Monroe Co.) | HCR | Rochester, NY, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=74015a75-000a-4ccd-a4fd-5b28c18a4cdf&ccId=19000101_000001&jobId=657689&lang=en_US&source=CC2) |
-| Respiratory Therapist | HIPAA | Smyrna, TN, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6cce395c-2392-4106-a2e8-7c1489b89156&ccId=19000101_000001&jobId=635591&lang=en_US&source=CC2) |
-| Dental Assistant | West Coast Dental | Corona, CA, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=695db8f0-3d9f-40f0-b68c-296ae057c44f&ccId=19000101_000001&jobId=572459&lang=en_US&source=CC2) |
-| Dental Assistant | West Coast Dental | Valencia, CA, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=695db8f0-3d9f-40f0-b68c-296ae057c44f&ccId=19000101_000001&jobId=572460&lang=en_US&source=CC2) |
-| Medical Assistant | dozee | Dallas/Fort Worth, Texas |  | 2026-11-26 | [Apply](https://jobs.lever.co/dozee/adb3faa0-a0ba-4a61-ae7e-ffceaf406a21) |
 | Radiologic Technologist | gohealthuc | Mechanicsburg - Mechanicsburg, PA |  | 2026-11-26 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Mechanicsburg---Mechanicsburg-PA/Radiologic-Technologist_JR113369) |
 | Radiologic Technologist | gohealthuc | Carlisle - Carlisle, PA |  | 2026-11-26 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Carlisle---Carlisle-PA/Radiologic-Technologist_JR113370) |
 | RBT / ABA Therapist: In-Home, Bronx, NY (10462) | oosmanagementcorp | Bronx, New York (10462) |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524962009) |
@@ -205,6 +203,8 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Patient Care Technician - PCT | freseniusmedicalcare | Ewa Beach, HI |  | 2026-11-26 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Ewa-Beach-HI/Patient-Care-Technician---PCT_R0278943) |
 | Medical Director of Behavioral Health | City of New York | New York City, NY, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103071) |
 | Junior Public Health Nurse, Bureau of School Health | City of New York | Long Island City, NY, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103356) |
+| Junior Public Health Nurse, Bureau of School Health | City of New York | Long Island City, NY, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103616) |
+| Patient Experience Coordinator (Onsite), Front Office Avondale Clinic | bcbsaz | Prosano Avondale 9321 West Thomas Rd Phoenix, AZ 85037 |  | 2026-11-26 | [Apply](https://bcbsaz.wd1.myworkdayjobs.com/en-US/bcbsazcareers/job/Prosano-Avondale-9321-West-Thomas-Rd-Phoenix-AZ-85037/Patient-Experience-Coordinator--Onsite---Front-Office-Avondale-Clinic_R6363) |
 <!-- JOBS_TABLE_END -->
 
 <details>
