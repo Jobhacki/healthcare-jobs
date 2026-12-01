@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-healthcare-jobs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-healthcare-jobs-light.svg"><img alt="Healthcare jobs: JobHacki job list, last updated on Nov 30, 2026" src="assets/dist/hero-healthcare-jobs-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-healthcare-jobs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-healthcare-jobs-light.svg"><img alt="Healthcare jobs: JobHacki job list, last updated on Dec 1, 2026" src="assets/dist/hero-healthcare-jobs-dark.svg" width="100%"></picture>
 
 <a href="#open-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/btn-primary-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/btn-primary-light.svg"><img alt="See the jobs" src="assets/dist/btn-primary-dark.svg" width="340"></picture></a>
 
@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>68,931</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>68,066</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 20:17 UTC</sub>
+<sub>Snapshot 2026-12-01 00:17 UTC</sub>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 **Hi, I'm Sophia, JobHacki's AI assistant. Pick a list, inspect a role, and follow its employer link.**
 
-Explore clinical, caregiving, and medical office roles in this fresh slice of jobs taken from employers' own hiring systems. Updated Nov 30, 2026.
+Explore clinical, caregiving, and medical office roles in this fresh slice of jobs taken from employers' own hiring systems. Updated Dec 1, 2026.
 
 [Back to all 12 lists](https://github.com/Jobhacki/jobs)
 
@@ -50,21 +50,140 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**68,931 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 20:17 UTC.** Apply links go to the employer's career page or hiring system.
+**68,066 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 00:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Part-Time Faculty Instructor, Prelicensure (Medical Dosage Calculations & Pharm... | wgu | United States |  | 2026-12-01 | [Apply](https://wgu.wd5.myworkdayjobs.com/en-US/external/job/United-States/Part-Time-Faculty-Instructor--Prelicensure--Medical-Dosage-Calculations---Pharmacology-_JR-026732) |
+| Medical Assistant - Allergy (Part Time) | schweigerderm | MO - Chesterfield Allergy |  | 2026-12-01 | [Apply](https://schweigerderm.wd12.myworkdayjobs.com/en-US/schweigercareers/job/MO---Chesterfield-Allergy/Medical-Assistant---Allergy--Full-Time-_R-2586) |
+| APRN or Physician's Assistant-PACE Program Port Charlotte | chaptershealth | Port Charlotte, FL |  | 2026-12-01 | [Apply](https://chaptershealth.wd5.myworkdayjobs.com/en-US/jobs/job/Port-Charlotte-FL/APRN-or-Physician-s-Assistant-PACE-Program-Port-Charlotte_R2611524) |
+| Behavioral Health Practitioner | son | Hastings, NE |  | 2026-12-01 | [Apply](https://son.wd108.myworkdayjobs.com/en-US/nebraskastatecareers/job/Hastings-NE/Behavioral-Health-Practitioner_JR2026-00030782) |
+| Donor Center Phlebotomist | americanredcross | 2 Locations |  | 2026-12-01 | [Apply](https://americanredcross.wd1.myworkdayjobs.com/en-US/american_red_cross_careers/job/Lewis-Center-OH/Donor-Center-Phlebotomist_RC92687) |
+| Med Tech - PRN | harmonyseniorservices | Simpsonville, South Carolina |  | 2026-12-01 | [Apply](https://harmonyseniorservices.wd108.myworkdayjobs.com/en-US/harmony_careers/job/Simpsonville-South-Carolina/Med-Tech---PRN_JR-005482) |
+| CNA / Full Time / 7p- 7a | harmonyseniorservices | Virginia Beach, Virginia |  | 2026-12-01 | [Apply](https://harmonyseniorservices.wd108.myworkdayjobs.com/en-US/harmony_careers/job/Virginia-Beach-Virginia/CNA---Full-Time---7p--7a_JR-005494-1) |
+| Behavioral Health Technician (Overnight) | brightli | Joplin, MO |  | 2026-12-01 | [Apply](https://brightli.wd5.myworkdayjobs.com/en-US/brightlitalent/job/Joplin-MO/Behavioral-Health-Technician--Overnight-_R-27235-1) |
+| Medical Assistant | gohealthuc | Hershey - Hershey, PA |  | 2026-12-01 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Hershey---Hershey-PA/Medical-Assistant_JR113396) |
+| Medical Assistant - Full Time- N. Huntingdon | gohealthuc | North Huntingdon Target Plaza - North Huntingdon, PA |  | 2026-12-01 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/North-Huntingdon-Target-Plaza---North-Huntingdon-PA/Medical-Assistant---Full-Time--N-Huntingdon_JR112755) |
+| Prior Authorization Clinical Pharmacist - Remote | promedica | Remote - Ohio |  | 2026-12-01 | [Apply](https://promedica.wd12.myworkdayjobs.com/en-US/external_careers/job/Remote---Ohio/Clinical-Pharmacist---Prior-Authorizations_JR-8912) |
+| Medical Assistant - (Part Time 20 hours per week) Hazleton, PA | marathonhealth | PA-Hazleton Township |  | 2026-12-01 | [Apply](https://marathonhealth.wd501.myworkdayjobs.com/en-US/marathon-health-careers/job/PA-Hazleton-Township/Medical-Assistant----Part-Time-20-hours-per-week--Hazleton--PA_JR109404) |
+| Family Medicine Physician West St. Paul | allina | Allina Health West St Paul Clinic |  | 2026-12-01 | [Apply](https://allina.wd5.myworkdayjobs.com/en-US/external/job/Allina-Health-West-St-Paul-Clinic/Family-Medicine-Physician-West-St-Paul_R-0076898) |
+| Direct Support Professional - Day Services | yai | Brooklyn |  | 2026-12-01 | [Apply](https://yai.wd5.myworkdayjobs.com/en-US/careers/job/Brooklyn/Direct-Support-Professional---Day-Services_R016168) |
+| Nursing Supervisor - Med Surgical Observations | honorhealth |  |  | 2026-12-01 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/John-C-Lincoln---250-E-Dunlap-Ave-Phoenix-AZ-85020/Nursing-Supervisor---Med-Surgical-Observations_JR13804) |
+| RN Tele/Med Surgical Days - New Grads May Apply | honorhealth |  |  | 2026-12-01 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/John-C-Lincoln---250-E-Dunlap-Ave-Phoenix-AZ-85020/RN-Tele-Med-Surgical-Days---New-Grads-May-Apply_JR13856-1) |
+| RN Tele/Med Surgical Days | honorhealth |  |  | 2026-12-01 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/John-C-Lincoln---250-E-Dunlap-Ave-Phoenix-AZ-85020/RN-Tele-Med-Surgical-Days_JR13853) |
+| LPN or Medical Assistant- Evernorth- St. Cloud, FL | cigna | Clinic - City of St. Cloud - 2950 Lakeshore Blvd - St. Cloud, FL |  | 2026-12-01 | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Clinic---City-of-St-Cloud---2950-Lakeshore-Blvd---St-Cloud-FL/LPN-or-Medical-Assistant--Evernorth--St-Cloud--FL_26014617) |
+| Lead Patient Navigator | bmc | Boston |  | 2026-12-01 | [Apply](https://bmc.wd1.myworkdayjobs.com/en-US/bmc/job/Boston/Lead-Patient-Navigator_52545) |
+| Occupational Therapist - LNMTC | nc | Wilson County, NC |  | 2026-12-01 | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/nc_careers/job/Wilson-County-NC/Occupational-Therapist---LNMTC_JR-129488) |
+| Administrative Specialist I / Medical Records Assistant | nc | Buncombe County, NC |  | 2026-12-01 | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/nc_careers/job/Buncombe-County-NC/Administrative-Specialist-I---Medical-Records-Assistant_JR-129469) |
+| Referral Specialist Neurology Clinic | bannerhealth | BUMC Phoenix (755 E McDowell Rd, 3rd Floor) |  | 2026-12-01 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-755-E-McDowell-Rd-3rd-Floor/Referral-Specialist-Neurology-Clinic_R4462063) |
+| Surgery Scheduler Colorectal Surgery | bannerhealth | BUMC Phoenix (1111 E McDowell Rd) |  | 2026-12-01 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Surgery-Scheduler-Colorectal-Surgery_R4460304-1) |
+| Patient Financial Services PFS Representative Advanced Medicine | bannerhealth | BUMC Phoenix Scottsdale Health Center Plus (18250 N Hayden Rd) |  | 2026-12-01 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-Scottsdale-Health-Center-Plus-18250-N-Hayden-Rd/Patient-Financial-Services-PFS-Representative-Advanced-Medicine_R4462344) |
+| Clinical Nursing Student - Early Career Decision Program - Youngstown | easyservice | 2 Locations |  | 2026-12-01 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Youngstown-OH/Clinical-Nursing-Student---Early-Career-Decision-Program---Youngstown_R290077) |
+| Medical Assistant (MA) - Medical Group - Float | easyservice | Amherst, OH |  | 2026-12-01 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Amherst-OH/Medical-Assistant--MA----Medical-Group---Float_R293337) |
+| Patient Care Technician (PCT) - Orthopedic Unit - St. Elizabeth Boardman Hospit... | easyservice | Youngstown, OH |  | 2026-12-01 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Youngstown-OH/Patient-Care-Technician--PCT----Orthopedic-Unit---St-Elizabeth-Boardman-Hospital_R288392) |
+| Nursing Assistant | bhs | Lexington, KY |  | 2026-12-01 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Lexington-KY/Nursing-Assistant_R26106861) |
+| Dental Assistant | aspendental | Macedonia, Ohio |  | 2026-12-01 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Macedonia-Ohio/Dental-Assistant_R2026-014657) |
+| Dental Assistant - Entry Level | aspendental | Joliet, Illinois |  | 2026-12-01 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Joliet-Illinois/Dental-Assistant---Entry-Level_R2026-014659-1) |
+| Patient Coordinator | aspendental | Streetsboro, Ohio |  | 2026-12-01 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Streetsboro-Ohio/Patient-Coordinator_R2026-014661) |
+| Patient Care Technician - PCT Training Provided | freseniusmedicalcare | Lebanon, NH |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Lebanon-NH/Patient-Care-Technician---PCT-Training-Provided_R0261915) |
+| Student Dietitian Clinical Placement | freseniusmedicalcare | Charleston, SC, USA |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Charleston-SC-USA/Student-Dietitian-Clinical-Placement_R0278559) |
+| Student Dietitian Clinical Placement | freseniusmedicalcare | Fairmont, WV, USA |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Fairmont-WV-USA/Student-Dietitian-Clinical-Placement_R0279034) |
+| Respiratory Therapist - FT | pacs |  |  | 2026-12-01 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/San-Diego-Post-Acute/Respiratory-Therapist---FT_JR191596) |
+| Staff Pharmacist | Walmart | (USA) MA TEWKSBURY 02222 WM SUPERCENTER |  | 2026-12-01 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MA-TEWKSBURY-02222-WM-SUPERCENTER/Staff-Pharmacist_R-2725023-1) |
+| Staff Pharmacist (hourly) | Walmart | (USA) AL FORT PAYNE 00691 WM SUPERCENTER |  | 2026-12-01 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-AL-FORT-PAYNE-00691-WM-SUPERCENTER/Staff-Pharmacist--hourly-_R-2725143-1) |
+| (USA) Pharmacy Tech Certified Sam's | Walmart | Houston, TX |  | 2026-12-01 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Houston-TX/XMLNAME--USA--Pharmacy-Tech-Certified-Sam-s_R-2725373) |
+| Staff Pharmacist Full Time | CVS Health | OH - North Olmsted |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/OH---North-Olmsted/Staff-Pharmacist-Full-Time_R1117489) |
+| Pharmacy Technician | CVS Health | FL - Jacksonville |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Jacksonville/Pharmacy-Technician_R1117475-1) |
+| Pharmacy Technician | CVS Health | FL - Jacksonville |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Jacksonville/Pharmacy-Technician_R1117470) |
+| Phlebotomist | Labcorp | Dallas TX |  | 2026-12-01 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Dallas-TX/Phlebotomist_2638864) |
+| Phlebotomist | Labcorp | West Chester PA |  | 2026-12-01 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/West-Chester-PA/Phlebotomist_2640280) |
+| Phlebotomist | Labcorp | Horsham PA |  | 2026-12-01 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Horsham-PA/Phlebotomist_2540951) |
+| Phlebotomist | Avera Health | Yankton, SD |  | 2026-12-01 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Yankton-SD/Phlebotomist_R-260030415) |
+| Patient Access Lead - Evening & Night Shifts - Full & Part Time Positions - S J... | Jefferson Health | Camden County, NJ |  | 2026-12-01 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Camden-County-NJ/Patient-Access-Lead---Evening---Night-Shifts---Full---Part-Time-Positions---S-Jersey-Locations--Cherry-Hill-Washington-Twnship-Stratford-_REQ-0041614) |
+| Patient Access Representative (Full Time) Outpatient - Abington Main Campus | Jefferson Health | Montgomery County, PA |  | 2026-12-01 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Patient-Access-Representative--Full-Time--Outpatient---Abington-Main-Campus_REQ-0039000-1) |
+| Senior Physical Therapist Jefferson Moss-Magee Karabots | Jefferson Health | Montgomery County, PA |  | 2026-12-01 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Senior-Physical-Therapist-Jefferson-Moss-Magee-Karabots_REQ-0041005) |
+| Utilization Management Behavioral Health Nurse | Humana | Remote Indiana |  | 2026-12-01 | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Remote-Indiana/Utilization-Management-Behavioral-Health-Nurse_R-435390) |
+| Dental Assistant | Jordan Valley Health | Springfield, MO |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697275) |
+| Personal Care Attendant (PCA), Jordan Valley Senior Care (JVSC) PACE | Jordan Valley Health | Springfield, MO |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4362147) |
+| LEAD REGISTERED DENTAL ASSISTANT (RDA) | Comprehensive Community Health Centers Inc. | Sunland, CA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698052) |
+| Residential Behavioral Health Counselor (Weekend) | Rimrock Trails Treatment Services | Prineville, OR |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698155) |
+| Personal Care Aide | KINGSWAY ARMS NURSING CENTER INC | Schenectady, NY |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2069861) |
+| Physical Therapist | KINGSWAY ARMS NURSING CENTER INC | Schenectady, NY |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1588588) |
+| Medical Assistant | Advantia Health | Bel Air, MD |  | 2026-11-30 | [Apply](https://advantia-health.breezy.hr/p/6efbb7e31ec5-medical-assistant) |
+| CPT-11857 GA Coordination & Patient Inquiries Virtual Assistant | 20four7VA | Worldwide |  | 2026-11-30 | [Apply](https://20four7va.breezy.hr/p/022c0904e80f-cpt-11857-ga-coordination-patient-inquiries-virtual-assistant) |
+| HIM SPECIALIST I - ONSITE HEALTH INFORMATION MANAGEMENT | Southern Coos Hospital & Health Center | Bandon, OR, US |  | 2026-11-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b9d52d75-5c86-4df1-b92d-35c8ecc38c21&ccId=19000101_000001&jobId=668471&lang=en_US&source=CC2) |
+| Speech-Language Pathologist (SLP) - Experienced Clinician | wovencare | Pueblo, Colorado, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/wovencare/jobs/5496891008) |
+| Speech-Language Pathologist (SLP) - Experienced Clinician | wovencare | 17230 Jackson Pkwy, Suite 220, Monument, CO 80132 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/wovencare/jobs/5496894008) |
+| Caregiver - New Providence, NJ | wellthy-care-network | United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/wellthy-care-network/jobs/8220060003) |
+| Administrative Medical Assistant - Conceirge Medicine | vailclinicincdbavailhealthhospital | Avon, Colorado, United States |  | 2026-11-30 | [Apply](https://www.vailhealth.org/careers/jobs/6274757004?gh_jid=6274757004) |
+| PRN Licensed Athletic Trainer - Foley, Alabama | urpt | Foley, AL |  | 2026-11-30 | [Apply](https://yourfuture.urpt.com/job/5312282007/?gh_jid=5312282007) |
+| Physical Therapy Technician- PRN | urpt | Nashville, TN |  | 2026-11-30 | [Apply](https://yourfuture.urpt.com/job/5312128007/?gh_jid=5312128007) |
+| Physical Therapy Technician - PRN | urpt | Blairsville, GA |  | 2026-11-30 | [Apply](https://yourfuture.urpt.com/job/5311817007/?gh_jid=5311817007) |
+| Program Therapist I or II ASIOP | the858emily123program | 1700 Westlake Avenue North, Suite 700 Seattle, WA 98109 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/the858emily123program/jobs/5496635008) |
+| Dental Assistant | specialty1 | Milwaukee, Wisconsin, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/specialty1/jobs/4732885006) |
+| Wound Care Physician | skilledwoundcare | Huntsville, AL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8219812003) |
+| Wound Care Physician | skilledwoundcare | Tucson, AZ |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8220049003) |
+| Internal Medicine Physician | skilledwoundcare | Tucson, AZ |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8220038003) |
+| PRN Medication Technician (AM) | silverado | Lee's Summit, Missouri |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5312141007) |
+| PRN Hospice RN Case Manager | silverado | Dallas, Texas |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5309813007) |
+| Full Time RN On-Call (Hospice) | silverado | Austin, Texas |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5311866007) |
+| Medical Assistant | optimamedical | 9171 W Thunderbird RD STE 101, Peoria, AZ 85381 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/optimamedical/jobs/4526846009) |
+| Hospice RN Case Manager | optimalcare | Cascade, MI |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/optimalcare/jobs/5490630008) |
+| Clinical Lab Scientist I | natera | San Carlos, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6268212004) |
+| Clinical Lab Operator I | natera | Austin, TX |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6211010004) |
+| Cardiac Sonographer- Rockford, IL | heartbeathealth | Rockford, IL |  | 2026-11-30 | [Apply](https://jobs.lever.co/heartbeathealth/d6222e25-394d-4e08-ab9f-2d6a2aab7538) |
+| Physical Therapist Assistant (Clarksville North) | USPhysicalTherapy2 | Clarksville, TN, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017138556) |
+| Physical Therapist Assistant / Certified Athletic Trainer - Industrial Injury P... | USPhysicalTherapy2 | Welcome, North Carolina, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017141316) |
+| Rehab Tech / Aide | USPhysicalTherapy2 | Frisco, TX, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017143106) |
+| PRN/Per-Diem Research Nurse | headlandsresearch | Escondido, California |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/headlandsresearch/jobs/4527120009) |
+| Family Physician - $40K Bonus | SaludFamilyHealthCenters | Sterling, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164399399) |
+| Dental Assistant | SaludFamilyHealthCenters | Commerce City, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164406884) |
+| Behavioral Health Provider | SaludFamilyHealthCenters | Fort Collins, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164407439) |
+| Patient Care Technician-Cardiovascular Intermediate Care Part Time Days | Northwestern Memorial Healthcare | Palos Heights, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164392559) |
+| Program Director-Oncology, South Region | Northwestern Memorial Healthcare | Orland Park, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164395139) |
+| Rehabilitation Nurse Technician Neuromuscular Weekender Part time Day Shift | Northwestern Memorial Healthcare | Wheaton, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164411229) |
+| Optometric Technician - Medical Assistant - Part Time | National Vision | Fort Wayne, IN, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000164405999) |
+| Optometric Technician - Medical Assistant | National Vision | Lone Tree, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000164408879) |
+| Hyperbaric Technologist - Hyperbaric Oxygen Therapist RT (Manistee & Traverse C... | Munson Healthcare | Manistee, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017138646) |
+| Patient Financial Svcs Specialist - Cardiac Diagnostic Suite | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017143906) |
+| Medical Business Associate - Urgent Care | Munson Healthcare | Gaylord, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017144256) |
+| RBT / $1/hr Raises for Clinical Skill Growth / Lead Instructor Pathway | firststepsforkids | 6767 Forest Lawn Drive, Los Angeles, California |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/firststepsforkids/jobs/4732930006) |
+| Behavior Technician / Youth Coaches & Camp Counselors / $23–$25/hr. | firststepsforkids | 5741 Las Virgenes Rd. Calabasas, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/firststepsforkids/jobs/4732934006) |
+| Behavior Technician / Help Children Ages 2–13 Thrive + Paid Training (January S... | firststepsforkids | 3280 Motor Ave., West Los Angeles, Ca. |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/firststepsforkids/jobs/4732935006) |
+| Clinic Medical Assistant Apprentice - Full Time (40 hours/week) | KittitasValleyHealthcare | Ellensburg, WA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000164395754) |
+| Medical Director Anesthesiologist - Montrose Regional Health - Montrose, CO - $... | essential | Montrose, CO |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/essential/jobs/5312315007) |
+| Patient Coordinator(Front Desk) | ecpcareers | Ashland, KY |  | 2026-11-30 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8966103002) |
+| Patient Access Advocate - Full-time Overnights | IntuitiveHealth1 | Woodway, TX, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017140874) |
+| Patient Access Advocate, Full Time, Mid Shift | IntuitiveHealth1 | Jacksonville, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017143016) |
+| Patient Access Advocate, Part-time Mid shift, Intracoastal | IntuitiveHealth1 | Jacksonville, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017143646) |
+| Dental Assistant | InternationalSOSGovernmentMedicalServices | Rochester, NY, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000164405809) |
+| Associate, Clinical Operations | daymarkhealth | Providence, RI |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/daymarkhealth/jobs/5493790008) |
+| Health Information Specialist I | datavant2 | Newark, California |  | 2026-11-30 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481742008) |
+| Director of Recreation / Recreation Therapist | crestwoodcareers | Lompoc, California, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8219847003) |
+| Clinical Director / LMFT, LCSW, Clinical Psychologist | crestwoodcareers | Santa Barbara, California, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8220078003) |
+| Lead Medical Assistant (MA) - Primary Care | convenientmd | Portsmouth, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5497105008) |
+| Lead Medical Assistant (MA) - Primary Care | convenientmd | Bangor, Maine, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5497102008) |
+| Lead Medical Assistant (MA) - Primary Care | convenientmd | Waterville, Maine, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5494884008) |
+| Direct Support Professional (DSP) | Dungarvin | Rohnert Park, CA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164390079) |
+| Direct Support Professional (DSP) | Dungarvin | Long Beach, CA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164390149) |
+| Direct Support Professional (DSP) / Adult Day Program | Dungarvin | Signal Hill, CA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164390229) |
+| Bilingual Medical Assistant - Little Road | centrumhealth | Arlington, Texas, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/centrumhealth/jobs/6237440004) |
+| Physical Therapist | bythebayhealth | Sonoma, California, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/bythebayhealth/jobs/5497133008) |
+| Hab Tech/Direct Support Professional | bayada | Wadesboro, NC 28170 / 34.968716777 / -80.078164306 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8966108002) |
+| Direct Support Professional (DSP) - Part-time | bayada | Raleigh, NC 27610 / 35.756422694 / -78.577185011 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8966136002) |
+| Clinical Manager, RN, Pediatrics | bayada | Greenville, NC 27834 / 35.610456837 / -77.404124707 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8951796002) |
+| Clinical Quality Lead, Outpatient Psychotherapy | onoshealth | San Francisco | $70-100/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/onoshealth/85645f1b-fff7-434f-9fd3-9ac930d69886) |
+| Licensed Social Worker (LSW) - Remote | bravehealth | Cleveland, Ohio | $60k-63k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/bravehealth/94856844-c5d6-4fbe-9657-9aa82de00332) |
+| Oncology Nurse Educator - Orlando, FL | AbbVie | Orlando, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017140726) |
+| Oncology Nurse Educator - Orlando, FL | AbbVie | Tampa, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017140796) |
 | Personal Care Aide (PCA) – Earn Up to $20/Hour! / FREE Training - Elmira, NY | Personal Care Aide Job Openings (NYS) | Elmira, NY |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2008811) |
 | Pharmacy Technician - Reasors | brookshires | Tulsa,OK - 11005 E. 41st St. |  | 2026-11-30 | [Apply](https://brookshires.wd108.myworkdayjobs.com/en-US/bgc/job/TulsaOK---11005-E-41st-St/Pharmacy-Technician---Reasors_JR10502) |
-| Clinical Associate | abbott | United States - Georgia - Athens |  | 2026-11-30 | [Apply](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Georgia---Athens/Clinical-Associate_31166955-1) |
-| Clinical Associate | abbott | United States - Florida - Vero Beach |  | 2026-11-30 | [Apply](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Florida---Vero-Beach/Clinical-Associate_31154379-1) |
 | ECP Spring 2027 – Outcome Based Care Initiative Centre for Health and Healthcare | weforum | New York |  | 2026-11-30 | [Apply](https://weforum.wd3.myworkdayjobs.com/en-US/forum_careers/job/New-York/ECP-Spring-2027---Outcome-Based-Care-Initiative-Centre-for-Health-and-Healthcare_R4390) |
 | Medical Assistant | teladoc | USA - Any Location (Remote) |  | 2026-11-30 | [Apply](https://teladoc.wd503.myworkdayjobs.com/en-US/teladochealth_is_hiring/job/USA---Any-Location-Remote/Medical-Assistant_JR21314) |
 | Behavioral Health Manager (Associate or Independently Licensed) - Phoenix/Avond... | bcbsaz | Prosano Avondale 9321 West Thomas Rd Phoenix, AZ 85037 |  | 2026-11-30 | [Apply](https://bcbsaz.wd1.myworkdayjobs.com/en-US/bcbsazcareers/job/Prosano-Avondale-9321-West-Thomas-Rd-Phoenix-AZ-85037/Behavioral-Health-Manager--Associate-or-Independently-Licensed----Phoenix-Avondale-Clinic---Onsite_R6336-1) |
 | Pharmacy Technician-Intermediate-Home Infusion - Per Diem | valleychildrens | Fresno, CA |  | 2026-11-30 | [Apply](https://valleychildrens.wd12.myworkdayjobs.com/en-US/vch_external/job/Fresno-CA/Pharmacy-Technician-Intermediate-Home-Infusion---Per-Diem_JR201458) |
 | Phlebotomist | vitalant | NJ Montvale |  | 2026-11-30 | [Apply](https://vitalant.wd12.myworkdayjobs.com/en-US/careers/job/NJ-Montvale/Phlebotomist_R26_0000003534) |
-| Clinical Lab Assistant | bannerhealth | BUMC Phoenix (1111 E McDowell Rd) |  | 2026-11-30 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/sonoraquestcareers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Clinical-Lab-Assistant_R4462064) |
 | Clinical Review Clinician - Appeals | centene | Remote-AZ |  | 2026-11-30 | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-AZ/Clinical-Review-Clinician---Appeals_1677880) |
 | Clinical Nurse / Outpatient Infusion / Westchester | msk | Westchester, NY |  | 2026-11-30 | [Apply](https://msk.wd108.myworkdayjobs.com/en-US/mskcc_careers_primary/job/Westchester-NY/Clinical-Nurse---Outpatient-Infusion---Westchester_104376-1) |
 | Patient Care Coordinator | gn | RI, Cranston |  | 2026-11-30 | [Apply](https://gn.wd3.myworkdayjobs.com/en-US/beltonecareers/job/RI-Cranston/Patient-Care-Coordinator_R30933-1) |
@@ -80,131 +199,12 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Patient Service Representative | maryfreebed | Troy, MI |  | 2026-11-30 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/en-US/mfb/job/Troy-MI/Patient-Service-Representative_JB103610) |
 | Medical Assistant (MA) - Muskegon Clinic | maryfreebed | Norton Shores, MI |  | 2026-11-30 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/en-US/mfb/job/Norton-Shores-MI/Medical-Assistant--MA----Muskegon-Clinic_JB103611) |
 | School-Based Therapist (Macon County) | centerstone | Lafayette, Tennessee |  | 2026-11-30 | [Apply](https://centerstone.wd5.myworkdayjobs.com/en-US/centerstonecareers/job/Lafayette-Tennessee/School-Based-Therapist--Macon-County-_JR-033989) |
-| Patient Care Technician (PCT) | aspendental | Berwyn, Illinois |  | 2026-11-30 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/wellnowurgentcarecareers/job/Berwyn-Illinois/Patient-Care-Technician--PCT-_R2026-014651) |
-| Patient Care Technician (PCT) | aspendental | Rochester, New York |  | 2026-11-30 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/wellnowurgentcarecareers/job/Rochester-New-York/Patient-Care-Technician--PCT-_R2026-014656) |
 | Licensed Practical Nurse - Med Surg - Warren Memorial Hospital -Full Time | valleyhealthlink | Front Royal, VA |  | 2026-11-30 | [Apply](https://valleyhealthlink.wd115.myworkdayjobs.com/en-US/valleyhealthcareers/job/Front-Royal-VA/Licensed-Practical-Nurse---Med-Surg---Warren-Memorial-Hospital--Full-Time_JR110068) |
 | Patient Service Associate (CNA Required) - Warren Memorial Hospital - Full Time | valleyhealthlink | Front Royal, VA |  | 2026-11-30 | [Apply](https://valleyhealthlink.wd115.myworkdayjobs.com/en-US/valleyhealthcareers/job/Front-Royal-VA/Patient-Service-Associate--CNA-Required----Warren-Memorial-Hospital---Full-Time_JR110067) |
 | Pre-Procedural Coordinator - OBGYN Clinic | gmh | Main Grady Campus (Downtown Atlanta) |  | 2026-11-30 | [Apply](https://gmh.wd12.myworkdayjobs.com/en-US/external_careers/job/Main-Grady-Campus-Downtown-Atlanta/Pre-Procedural-Coordinator---OBGYN-Clinic--FT-Days_R26004880) |
 | Clinical Dietiitan - Day Shift | gmh | Main Grady Campus (Downtown Atlanta) |  | 2026-11-30 | [Apply](https://gmh.wd12.myworkdayjobs.com/en-US/external_careers/job/Main-Grady-Campus-Downtown-Atlanta/Clinical-Dietiitan---Day-Shift_R26006040-1) |
 | Nurse Navigator II (Day Shift) Center for Surgical Optimization | christianacare | Newark, DE |  | 2026-11-30 | [Apply](https://christianacare.wd5.myworkdayjobs.com/en-US/cchs/job/Newark-DE/Nurse-Navigator---Day-Shift--Center-for-Surgical-Optimization_JR93896) |
 | Emergency Medical Technician (EMT)- Wilmington Hospital - Day/Evening | christianacare | Wilmington, DE |  | 2026-11-30 | [Apply](https://christianacare.wd5.myworkdayjobs.com/en-US/cchs/job/Wilmington-DE/Emergency-Medical-Technician--EMT---Wilmington-Hospital---Day-Evening_JR95052) |
-| Donor Center Phlebotomist | americanredcross | Pleasant Hill, CA |  | 2026-11-30 | [Apply](https://americanredcross.wd1.myworkdayjobs.com/en-US/american_red_cross_careers/job/Pleasant-Hill-CA/Donor-Center-Phlebotomist_RC91262) |
-| Med Tech - PRN | harmonyseniorservices | Roanoke, Virginia |  | 2026-11-30 | [Apply](https://harmonyseniorservices.wd108.myworkdayjobs.com/en-US/harmony_careers/job/Roanoke-Virginia/Med-Tech---PRN_JR-005483) |
-| Radiologic Technologis Part Time Princeton WV | gohealthuc | Princeton - Princeton, WV |  | 2026-11-30 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Princeton---Princeton-WV/Radiologic-Technologis-Part-Time-Princeton-WV_JR113378) |
-| Radiologic Technologist Sign on Bonus $7500 | gohealthuc | Elkton - Elkton, MD |  | 2026-11-30 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Elkton---Elkton-MD/Radiologic-Technologist-Sign-on-Bonus--7500_JR113384) |
-| Medical Assistant - Part Time | gohealthuc | Castro - San Francisco, CA |  | 2026-11-30 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Castro---San-Francisco-CA/Medical-Assistant---Part-Time_JR113386) |
-| Physician Practice RN | nyuhs | Vestal, NY |  | 2026-11-30 | [Apply](https://nyuhs.wd12.myworkdayjobs.com/en-US/nyuhscareers1/job/Vestal-NY/Physician-Practice-RN_R0000017435) |
-| Radiology Assistant | nyuhs | Johnson City, NY |  | 2026-11-30 | [Apply](https://nyuhs.wd12.myworkdayjobs.com/en-US/nyuhscareers1/job/Johnson-City-NY/Radiology-Assistant_R0000016623) |
-| Physician Assistant (PA) Breast Surgery | nyuhs | Johnson City, NY |  | 2026-11-30 | [Apply](https://nyuhs.wd12.myworkdayjobs.com/en-US/nyuhscareers1/job/Johnson-City-NY/Physician-Assistant--PA--Breast-Surgery_R0000017466) |
-| Patient Representative I - Louisville | cincinnatichildrens | Louisville HI |  | 2026-11-30 | [Apply](https://cincinnatichildrens.wd5.myworkdayjobs.com/en-US/careersatcincinnatichildrens/job/Louisville-HI/Patient-Representative-I---Louisville_JR227270) |
-| Medical Assistant - Pontiac, MI | marathonhealth | MI-Pontiac |  | 2026-11-30 | [Apply](https://marathonhealth.wd501.myworkdayjobs.com/en-US/marathon-health-careers/job/MI-Pontiac/Medical-Assistant---Pontiac--MI_JR109127) |
-| Medical Assistant - Taylor, MI | marathonhealth | MI-Taylor |  | 2026-11-30 | [Apply](https://marathonhealth.wd501.myworkdayjobs.com/en-US/marathon-health-careers/job/MI-Taylor/Medical-Assistant---Taylor--MI_JR109023) |
-| Physician Assistant | marathonhealth | CO-Northglenn |  | 2026-11-30 | [Apply](https://marathonhealth.wd501.myworkdayjobs.com/en-US/marathon-health-careers/job/CO-Northglenn/Physician-Assistant_JR109332) |
-| Patient Relations Representative Deer Valley | honorhealth |  |  | 2026-11-30 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Patient-Relations-Representative-Deer-Valley_JR13964-1) |
-| Registration Scheduler Deer Valley Heart Care | honorhealth |  |  | 2026-11-30 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley-Medical-Office-Building---19636-N-27th-Ave-Phoenix-AZ-85027/Registration-Scheduler-Deer-Valley-Heart-Care_JR13784) |
-| Patient Care Technician OR PreOp PACU | honorhealth |  |  | 2026-11-30 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Patient-Care-Technician-OR-PreOp-PACU_JR13936) |
-| Part-Time Inpatient Staff Pharmacist (Overnights/Holidays) - NV/CO | cigna | 2 Locations |  | 2026-11-30 | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Las-Vegas-NV/Part-Time-Inpatient-Staff-Pharmacist--Overnights-Holidays----NV-CO_26014547) |
-| Medical Assistant - Certified, Family Medicine - Vinton | carilionclinic | Vinton, Virginia |  | 2026-11-30 | [Apply](https://carilionclinic.wd12.myworkdayjobs.com/en-US/external_careers/job/Vinton-Virginia/Medical-Assistant---Certified--Family-Medicine---Vinton_R163844-1) |
-| Medical Assistant - Certified, Family Medicine - North Roanoke | carilionclinic | Roanoke, Virginia |  | 2026-11-30 | [Apply](https://carilionclinic.wd12.myworkdayjobs.com/en-US/external_careers/job/Roanoke-Virginia/Medical-Assistant---Certified--Family-Medicine---North-Roanoke_R163847) |
-| Clinical Social Worker - MSW | carilionclinic | Roanoke, Virginia |  | 2026-11-30 | [Apply](https://carilionclinic.wd12.myworkdayjobs.com/en-US/external_careers/job/Roanoke-Virginia/Clinical-Social-Worker---MSW_R163722) |
-| Clinical Nurse II: Post Cardiothoracic Surgery-C8 24 hrs/week Weekend Track Nig... | albanymed | 43 New Scotland Avenue Albany, NY 12208 |  | 2026-11-30 | [Apply](https://albanymed.wd5.myworkdayjobs.com/en-US/albany_med/job/43-New-Scotland-Avenue-Albany-NY-12208/Clinical-Nurse-II--Post-Cardiothoracic-Surgery-C8-24-hrs-week-Weekend-Track-Nights_72120-1) |
-| Medical Laboratory Technician II (MLT) - Marcum & Wallace Hospital | easyservice | Irvine, KY |  | 2026-11-30 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Irvine-KY/Medical-Laboratory-Technician-II--MLT----Marcum---Wallace-Hospital_R293876) |
-| Cytotechnologist - Lourdes Hospital | easyservice | Paducah, KY |  | 2026-11-30 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Paducah-KY/Cytotechnologist---Lourdes-Hospital_R293766) |
-| Dental Assistant - St. Elizabeth Youngstown Medical Office Building | easyservice | Youngstown, OH |  | 2026-11-30 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Youngstown-OH/Dental-Assistant---St-Elizabeth-Youngstown-Medical-Office-Building_R292194) |
-| Patient Access Coordinator | bhs | Lexington, KY |  | 2026-11-30 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Lexington-KY/Patient-Access-Coordinator_R26110377-1) |
-| Patient Access Coordinator | bhs | Louisville, KY |  | 2026-11-30 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Louisville-KY/Patient-Access-Coordinator_R26107872) |
-| Nursing Assistant 2D Neuro FT Nights | bhs | New Albany, IN |  | 2026-11-30 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/New-Albany-IN/Nursing-Assistant-2D-Neuro-FT-Nights_R26109245) |
-| Dental Assistant | aspendental | Tampa, Florida |  | 2026-11-30 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Tampa-Florida/Dental-Assistant_R2026-014627) |
-| Patient Care Technician - PCT | freseniusmedicalcare | Norwalk, OH, USA |  | 2026-11-30 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Norwalk-OH-USA/Patient-Care-Technician---PCT_R0271920) |
-| Patient Care Technician - PCT | freseniusmedicalcare | Fayetteville, NC |  | 2026-11-30 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Fayetteville-NC/Patient-Care-Technician---PCT_R0279058) |
-| Patient Care Technician - PCT | freseniusmedicalcare | Smithfield, NC |  | 2026-11-30 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Smithfield-NC/Patient-Care-Technician---PCT_R0279217) |
-| Staff Pharmacist | Walmart | (USA) TX SHERMAN 00947 WM SUPERCENTER |  | 2026-11-30 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TX-SHERMAN-00947-WM-SUPERCENTER/Staff-Pharmacist_R-2723725) |
-| Staff Pharmacist | Walmart | (USA) MS CLEVELAND 01530 WM SUPERCENTER |  | 2026-11-30 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MS-CLEVELAND-01530-WM-SUPERCENTER/Staff-Pharmacist_R-2721817) |
-| Pharmacy Tech Sam's | Walmart | Indianapolis, IN |  | 2026-11-30 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Indianapolis-IN/Pharmacy-Tech-Sam-s_R-2725011) |
-| Patient Access Representative / Bismarck South Clinic / 40hrs/week | Sanford Health | ND, Bismarck |  | 2026-11-30 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/ND-Bismarck/Patient-Access-Representative---Bismarck-South-Clinic---40hrs-week_R-0282464) |
-| RN Inpatient - Endoscopy | Sanford Health | ND, Fargo |  | 2026-11-30 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/ND-Fargo/RN-Inpatient---Endoscopy_R-0282960) |
-| Patient Access Representative / Float Pool / PRN | Sanford Health | SD, Sioux Falls |  | 2026-11-30 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/SD-Sioux-Falls/Patient-Access-Representative---Float-Pool---PRN_R-0282461) |
-| Pharmacy Technician | CVS Health | IL - Northbrook |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Northbrook/Pharmacy-Technician_R1116700-1) |
-| Pharmacy Technician | CVS Health | 07521 - North Carolina CVS Pharmacy, L.L.C. |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/07521---North-Carolina-CVS-Pharmacy-LLC/Pharmacy-Technician_R1116802) |
-| Pharmacy Technician | CVS Health | IN - Chesterton |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IN---Chesterton/Pharmacy-Technician_R1115994) |
-| Clinical Laboratory Technologist | Labcorp | Johnson City TN |  | 2026-11-30 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Johnson-City-TN/Clinical-Laboratory-Technologist_2640698) |
-| Phlebotomist- Per Diem | Labcorp | Belleville NJ |  | 2026-11-30 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Belleville-NJ/Phlebotomist--Per-Diem_268721) |
-| Clinical Laboratory Technologist | Labcorp | Wichita KS |  | 2026-11-30 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Wichita-KS/Clinical-Laboratory-Technologist_2641531) |
-| Patient Support Technician | Avera Health | Sioux Falls, SD |  | 2026-11-30 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Sioux-Falls-SD/Patient-Support-Technician_R-260031689) |
-| Patient Care Assistant | Avera Health | Aberdeen, SD |  | 2026-11-30 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Aberdeen-SD/Patient-Care-Assistant_R-260032117) |
-| Radiology Technologist / PRN | Avera Health | Rock Rapids, IA |  | 2026-11-30 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Rock-Rapids-IA/Radiology-Technologist---PRN_R-260032150) |
-| Patient Access Lead - FT, Night (Varied Hours) - Cherry Hill ED | Jefferson Health | Camden County, NJ |  | 2026-11-30 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Camden-County-NJ/Patient-Access-Lead---FT--Night--Varied-Hours----Cherry-Hill-ED_REQ-0040891-1) |
-| Patient Access Lead - FT, Day (7A-3:30P) - Stratford ED | Jefferson Health | Camden County, NJ |  | 2026-11-30 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Camden-County-NJ/Patient-Access-Lead---FT--Day--7A-3-30P----Stratford-ED_REQ-0040895-1) |
-| Patient Access Representative - FT, Day (11A-7:30P) - Stratford ED | Jefferson Health | Camden County, NJ |  | 2026-11-30 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Camden-County-NJ/Patient-Access-Representative---FT--Day--11A-7-30P----Stratford-ED_REQ-0040900-1) |
-| Surgical Technologist - UW Medical Center-Northwest | University of Washington | Seattle, WA |  | 2026-11-30 | [Apply](https://uw.wd5.myworkdayjobs.com/en-US/UWHires/job/Seattle-WA/Surgical-Technologist---UW-Medical-Center-Northwest_REQ-0000139413-1) |
-| Clinical Pharmacist Lead | Humana | Remote Nationwide |  | 2026-11-30 | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Remote-Nationwide/Clinical-Pharmacist-Lead_R-438059) |
-| Registered Dietitian | welbehealth | Stockton, CA, USA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8962734002) |
-| Home Health Physical Therapy Assistant PTA | vitalcaringgroup | Allen,Texas, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4514926009) |
-| Home Health Aide | vitalcaringgroup | Tulsa, Oklahoma, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4519540009) |
-| Physical Therapist (Float) | urpt | Fayetteville, NC |  | 2026-11-30 | [Apply](https://yourfuture.urpt.com/job/5311745007/?gh_jid=5311745007) |
-| Physical Therapist Assistant | urpt | Salem, OH |  | 2026-11-30 | [Apply](https://yourfuture.urpt.com/job/5311735007/?gh_jid=5311735007) |
-| Physical Therapist | urpt | M'boro Kensington, TN |  | 2026-11-30 | [Apply](https://yourfuture.urpt.com/job/5312036007/?gh_jid=5312036007) |
-| Chemotherapy Infusion Technician | theoncologyinstitute | Santa Ana, California, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8216718003) |
-| Licensed Practical Nurse | sonobello | LA - Baton Rouge |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/sonobello/jobs/5496421008) |
-| Wound Care Physician | skilledwoundcare | Birmingham, AL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8219560003) |
-| Internal Medicine Physician | skilledwoundcare | Birmingham, AL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8219508003) |
-| Family Medicine Physician | skilledwoundcare | Birmingham, AL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8219497003) |
-| Full Time Certified Nursing Assistant (PM) | silverado | Bellevue, Washington |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5311973007) |
-| Full Time Caregiver (AM) | silverado | San Juan Capistrano. California |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5312050007) |
-| Pharmacy Refill Technician $2,500 Sign On Bonus | shieldshealthsolutions | Jacksonville, FL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8219520003) |
-| Bilingual Behavioral Health Care Manager | Oscar Health | Remote |  | 2026-11-30 | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8380019) |
-| Aesthetic Injector (RN, NP or PA) | orangetwist | Highland Village, Texas, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/orangetwist/jobs/5310939007) |
-| Surgical Assistant | oralsurgerypartners | Gainesville, Virginia, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/oralsurgerypartners/jobs/5496577008) |
-| Medical Assistant | optimamedical | 13926 W. Bell Road, Surprise, AZ 85374 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/optimamedical/jobs/4526409009) |
-| Medical Assistant | optimamedical | 13926 W. Bell Road, Surprise, AZ 85374 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/optimamedical/jobs/4526472009) |
-| Behavioral Health Medical Assistant (Remote) | optimamedical | Remote, Arizona only |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/optimamedical/jobs/4526075009) |
-| Medical Assistant | optimadermatologycareers | York, ME |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/optimadermatologycareers/jobs/6274024004) |
-| RBT / ABA Therapist: In-Home, Bronx, NY (10462) | oosmanagementcorp | Bronx, New York (10462) |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4526079009) |
-| RBT / ABA Therapist: Center-Based & In-Home, Bayside, Queens NY | oosmanagementcorp | Bayside, Queens (11364) |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4526070009) |
-| Help Write the Next Chapter in a Child's Story! / ABA Behavior Therapist -Putna... | oosmanagementcorp | Putnam Valley, NY |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4526215009) |
-| Certified Nursing Assistant, CNA (Full Time / Night Shift) | nationallutheraninc | 400 Clocktower Ridge Dr, Winchester, VA 22603 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/nationallutheraninc/jobs/4524433009) |
-| Patient Service Representative | metroveincenters | Merrick, NY |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/metroveincenters/jobs/4526362009) |
-| Physical Therapist - Pelvic Floor | USPhysicalTherapy2 | Plymouth, MI, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017131034) |
-| Physical Therapist - Pediatrics | USPhysicalTherapy2 | Plymouth, MI, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017131441) |
-| Assistant Clinical Director | USPhysicalTherapy2 | Garden City, NY, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017135096) |
-| PRN Hospice Aide | luminaryhospice | Fort Wayne, Indiana |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/luminaryhospice/jobs/5496670008) |
-| Resident Assistant, Memory Care - Part-Time | SpectrumRetirementCommunities | Creve Coeur, MO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017131106) |
-| Medication Assistant, Assisted Living - Part-Time | SpectrumRetirementCommunities | Creve Coeur, MO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017131156) |
-| Wellness Nurse - Part-Time | SpectrumRetirementCommunities | Lombard, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017134826) |
-| Occupational Therapist, OT | inhometherapy | Port St Lucie, FL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/inhometherapy/jobs/5311854007) |
-| Pharmacy Technician Temporary | SaludFamilyHealthCenters | Commerce City, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164373069) |
-| Medical Assistant | SaludFamilyHealthCenters | Brighton, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164373399) |
-| Medical Assistant | SaludFamilyHealthCenters | Longmont, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164380889) |
-| Specialty Pharmacist - Cincinnati, OH | houserx | Cincinnati, OH |  | 2026-11-30 | [Apply](https://www.houserx.com/careers?gh_jid=4757780005) |
-| Lead Medical Assistant | greenbrookmedical | New Port Richey, FL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/greenbrookmedical/jobs/5496751008) |
-| Patient Services Rep-Primary Care Crystal Lake Full Time Days | Northwestern Memorial Healthcare | Crystal Lake, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164346269) |
-| Medical Assistant - Oncology Infusion Galter, Casual, Days | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164351789) |
-| Outpatient Occupational Therapist-Full-time | Northwestern Memorial Healthcare | Sandwich, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164360425) |
-| Optometric Technician - Medical Assistant - Bilingual | National Vision | Clifton, NJ, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000164367839) |
-| Sr. Coder Abstractor - Outpatient Surgery ($4,500 sign on bonus) | Munson Healthcare | Remote, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017130296) |
-| Medical Assistant Apprenticeship - Cedarwood Internal Medicine | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017135046) |
-| Emergency Room Technician II (Nursing Assistant, EMT) | Munson Healthcare | Traverse City, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017136336) |
-| Hospice Chaplain (Philadelphia, PA) | ennoblecare | Philadelphia, PA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/ennoblecare/jobs/4732741006) |
-| Surgery Scheduler - M-F, full benefits! | ecpcareers | Tallmadge, OH |  | 2026-11-30 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8965428002) |
-| Medical Information Representative | EVERSANA | Overland Park, KS, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/EVERSANA1/744000164365000) |
-| Physical Therapist | cranialtechnologies | Fort Myers, Florida, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8965740002) |
-| Orthotist | cranialtechnologies | Fort Myers, Florida, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8965742002) |
-| Occupational Therapist | cranialtechnologies | Fort Myers, Florida, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8965741002) |
-| Medical Assistant | cortica | Tempe, Arizona, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/cortica/jobs/8963041002) |
-| New Grad - Physician Assistant (PA) - Urgent Care | convenientmd | Manchester, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496516008) |
-| New Grad - Physician Assistant (PA) - Urgent Care | convenientmd | Concord, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496539008) |
-| Lead Physician Assistant (PA) - Urgent Care | convenientmd | Plaistow, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496662008) |
-| DSP - 2nd Shift | Dungarvin | Columbus, OH, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164344240) |
-| Direct Support Professional (DSP) | Dungarvin | Long Beach, CA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164351360) |
-| Caregiver | Dungarvin | Madison, WI, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164367501) |
-| Care Coordinator - Boston - Lynnfield | bondvet | Boston, MA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/bondvet/jobs/6273861004) |
-| Physical Therapist - Weekend Visits | bayada | Vail, AZ 85641 / 32.010446998 / -110.72436243 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8965822002) |
-| Physical Therapist | bayada | Magnolia, DE 19962 / 39.07231038 / -75.502605412 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8965605002) |
-| Physical Therapist | bayada | Dover, DE 19901 / 39.154775745 / -75.516464902 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8965603002) |
-| Clinic Operations Supervisor | hellobrightline | Westchester, NY |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/hellobrightline/86cf306a-cd1e-48bb-8255-de8eb032933c) |
-| LPN | AsburyCommunities | Erie, PA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/AsburyCommunities/744000164387670) |
-| LPN | AsburyCommunities | Mechanicsburg, PA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/AsburyCommunities/744000164388988) |
-| Home Care Coordinator | ArgusHomeHealthcare | Cañon City, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/ArgusHomeHealthcare/744000164352380) |
 <!-- JOBS_TABLE_END -->
 
 <details>
