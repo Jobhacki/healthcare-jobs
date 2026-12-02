@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>48,101</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>48,052</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 08:18 UTC</sub>
+<sub>Snapshot 2026-12-02 12:18 UTC</sub>
 
 </div>
 
@@ -50,12 +50,21 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**48,101 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
+**48,052 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| MEDICAL ASSISTANT/INTERNAL MED- M/Tu/Th (900-530) & Wed (9:30-2) | ADP employer 340981d8 | Smallwood, Toledo, OH, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340981d8-e3b1-4d14-850e-ac2e62cb006a&ccId=19000101_000001&jobId=590060&lang=en_US&source=CC2) |
+| Senior Patient & Customer Experience Assistant | Northwell Health | Sleepy Hollow, Westchester, United States |  | 2026-12-02 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202635) |
+| Patient Access Services Representative | Northwell Health | Sleepy Hollow, Westchester, United States |  | 2026-12-02 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/200861) |
+| Sonographer (Per-diem/On-Call) | Radia | Olympia, WA, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=392be3d9-ad85-4cb1-b4e1-50801a42f23d&ccId=19000101_000001&jobId=576707&lang=en_US&source=CC2) |
+| Wound Care Physician | skilledwoundcare | Stockton, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8222033003) |
+| Wound Care Physician | skilledwoundcare | San Jose, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8222015003) |
+| Internal Medicine Physician | skilledwoundcare | Stockton, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8222022003) |
+| Medical Assistant Medical Oncology Full time | Northwestern Memorial Healthcare | Oakbrook, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164760840) |
+| Optometrist TEST | National Vision | Albuquerque, NM, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000164779329) |
+| Appointment Scheduler | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164776475) |
+| Case Manager | City of New York | Long Island City, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180256) |
 | Physical Therapist (PT) Full-Time \*\*$2,000 Retention Bonus | USPhysicalTherapy2 | Everett, Washington, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017174736) |
 | Medical Imaging Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668289) |
 | Clinical Development Engineering Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668609) |
@@ -65,6 +74,16 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Registered Behavior Technician (RBT) | Finni Health | Chicago Heights, Illinois | $22-25/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/finni-health/1cca7fb7-9d01-47e3-94e2-18927bfb2260) |
 | Registered Behavior Technician (RBT) | Finni Health | Seal Beach, California | $24-27/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/finni-health/984e31e3-98eb-4b0f-b3fe-c936580f7a4e) |
 | Behavior Technician (RBT) | Finni Health | McEwen, Tennessee | $20-25/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/finni-health/b8c8b38f-b9bf-40b2-b57e-4af31eda2161) |
+| Mental Health Clinician | Clarvida | Tacoma, WA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pathways/job/oWT9Bfwj) |
+| Behavioral Health Specialist | Clarvida | Tacoma, WA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pathways/job/oMT9Bfw9) |
+| Mental Health Clinician - IN PERSON (LPC, LCSW, LCPC) | Clarvida | Boise, ID, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pathways/job/oWbaBfwC) |
+| Advanced Pharmacy Technician, Investigative Drug Services | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=991787&lang=en) |
+| Patient Service Representative - PT - Weekends | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=989265&lang=en) |
+| Clinic Practice Manager - Supportive Care and Integrative Oncology | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=984933&lang=en) |
+| Occupational Therapist Assistant | Commonwealth of Massachusetts | Tewksbury, MA, US |  | 2026-12-01 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600079W&lang=en) |
+| Patient Care Technician (Local) $30/ hour- FlexStaff | Northwell Health | Poughkeepsie, Dutchess, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205514) |
+| Behavioral Health Clinical SME – Independent Consultant Talent Pipeline | Altarum | United States |  | 2026-12-01 | [Apply](https://jobs.lever.co/altarum/0a0c4ea1-03d7-4df6-9570-2427ecc4e472) |
+| Orthodontic Dental Assistant | Vitana Pediatric & Orthodontic Partners | Celebration, FL | $18-22/hr | 2026-12-01 | [Apply](https://jobs.lever.co/vitana-pediatric/6cc6f868-d9cd-4206-88e5-7285d6c8da79) |
 | Hygiene Dental Assistant | Absolute Dental | Las Vegas, NV, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/absolutedental/job/ohWAAfw7) |
 | Per Diem Direct Support Opportunities / Westchester County / $20.25/hr | Ability Beyond | Chappaqua, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/abilitybeyondcareers/job/oFYaBfw8) |
 | Home-based Community Habilitation DSP | Ability Beyond | Westchester, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/abilitybeyondcareers/job/oDYaBfw6) |
@@ -83,12 +102,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Audiologist - WarriorVets Medical Services - Gainesville, FL - In Your Clinic | Warrior Vets Medical Services, PLLC. | Gainesville, FL |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683866) |
 | Optometrist - WarriorVets Medical Services, PLLC - Minneapolis, MN | Warrior Vets Medical Services, PLLC. | Minneapolis, MN |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683806) |
 | Physician Assistant | Ventura Orthopaedic Medical Group | Ventura, CA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701635) |
-| MEDICAL ASSISTANT/NEPHROLOGY - M-TH (830-5), F (830-4) | ADP employer 340981d8 | Main Campus, Toledo, OH, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340981d8-e3b1-4d14-850e-ac2e62cb006a&ccId=19000101_000001&jobId=596740&lang=en_US&source=CC2) |
-| MEDICAL ASSISTANT/NEPHROLOGY FINDLAY OH M-TH (830-5), F (830-4) | ADP employer 340981d8 | Findlay-Lake Erie Nephrology, Findlay, OH, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340981d8-e3b1-4d14-850e-ac2e62cb006a&ccId=19000101_000001&jobId=593786&lang=en_US&source=CC2) |
-| Patient Service Representative | ADP employer 2bf45704 | Bryn Mawr, PA, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bf45704-d994-4682-b394-403ac25bdf8c&ccId=19000101_000001&jobId=471697&lang=en_US&source=CC2) |
-| Staff Pharmacist | Ahschc | Oakland, CA | $135.486k-138.879k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/ahschc/c7c36d62-e49c-44d6-86bb-1cd9415e8ce3) |
-| Staff Pharmacist | Ahschc | Oakland, CA | $135.486k-138.879k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/ahschc/489cfe59-cae5-4330-9f31-61a6411bf5ff) |
-| Pharmacy Technician | Ahschc | Oakland, CA | $23-28/hr | 2026-12-01 | [Apply](https://jobs.lever.co/ahschc/aa372bf6-3e73-41a0-93a0-3441435bac05) |
 | Surgical Physician Assistant Orthopedics / Urology | Nuvance Health Med Practice CT | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oFZ4Afw2) |
 | Surgical Physician Assistant Orthopedic / Urology | Nuvance Health Med Practice CT | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oEZ4Afw1) |
 | Inpatient Surgical Physician Assistant / Nurse Practitioner | Nuvance Health Med Practice CT | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oGEWAfwA) |
@@ -141,7 +154,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Wellness Nurse - Part-Time | SpectrumRetirementCommunities | Cary, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017170876) |
 | Rehabilitation Nurse Technician Neuromuscular Weekender Part time Days 12 Hour... | Northwestern Memorial Healthcare | Wheaton, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164649716) |
 | Radiology Technologist- Orthopedics Part Time Days | Northwestern Memorial Healthcare | Warrenville, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164657909) |
-| Patient Care Tech- Observation Part Time Nights | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164661829) |
 | Nuclear Medicine Technologist - Full time | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017167966) |
 | Radiologic Technologist - Full time Days | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017168066) |
 | Technologist Extender - Interventional Radiology (Entry Level) | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017168336) |
@@ -161,6 +173,8 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Dental Assistant | 42northdental | Worcester, MA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/42northdental/jobs/4529540009) |
 | Chiropractic Physician - Kildeer (Full-time, Salary and Benefits!) | Aligned Modern Health | Kildeer, IL |  | 2026-12-01 | [Apply](https://aligned-modern-health.breezy.hr/p/9c9320a842ac-chiropractic-physician-kildeer-full-time-salary-and-benefits) |
 | CPT-11847 Patient Support & Coaching Virtual Assistant | 20four7VA | Worldwide |  | 2026-12-01 | [Apply](https://20four7va.breezy.hr/p/575ac7e31da8-cpt-11847-patient-support-coaching-virtual-assistant) |
+| Certified Peer Navigator - HDSP | Amityfdn | 475-750 Rice Canyon Rd., Susanville, CA 96127 | $32/hr | 2026-12-01 | [Apply](https://jobs.lever.co/amityfdn/8eb1504d-05b2-4662-8a87-c3bdaeb66aff) |
+| Associate Director, Clinical Operations | Alector | United States | $200k-215k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/alector/31ee9bdb-41cc-48b8-bbdc-848b6ca23d43) |
 | Home Care Coordinator | welbehealth | San Jose, CA, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8965494002) |
 | Practice Manager - Fairfax Animal Hospital | vetevolve | Falls Church, Virginia |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/vetevolve/jobs/5498043008) |
 | Patient Access Representative | vailclinicincdbavailhealthhospital | Avon, Colorado, United States |  | 2026-12-01 | [Apply](https://www.vailhealth.org/careers/jobs/6276050004?gh_jid=6276050004) |
@@ -191,20 +205,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Patient Access Advocate, PRN | IntuitiveHealth1 | Milton, DE, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017164026) |
 | Physician Assistant, Home and Virtual Care | daymarkhealth | Providence, RI |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/daymarkhealth/jobs/5497838008) |
 | Remote Therapist — LSW or LPC Required / Free Supervision | daybreakhealth | Remote - Illinois |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/daybreakhealth/jobs/5312079007) |
-| Health Information Specialist I - Remote | datavant2 | Boise, Idaho |  | 2026-12-01 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5490143008) |
-| Health Information Specialist I | datavant2 | Muskogee, OK |  | 2026-12-01 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5493355008) |
-| Health Information Specialist I | datavant2 | Oklahoma City, OK |  | 2026-12-01 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494942008) |
-| Registered Behavior Technician (RBT) / Certification Required | tellos | United States / Barnwell, SC | $22-28/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/tellos/77262a42-4a27-49c2-92cb-b1c9b8ae78de) |
-| Occupational Therapist (OT) | rebecca-school | Mount Vernon, NY | $30-34.8/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/Rebecca-School/7e5a5801-4ebe-4931-8b60-3bbe23fb7a73) |
-| Direct Support Professional (DSP) - MD DAY HABILITATION | allinc | Bel Air, Maryland |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/allinc/jobs/8967429002) |
-| Direct Support Professional (DSP) | allinc | Manchester, New Hampshire |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/allinc/jobs/8967135002) |
-| Pediatric Speech-Language Pathologist Clinical Fellow (Part-time) | allcareers | Irvine, CA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/allcareers/jobs/8948603002) |
-| Licensed Social Worker (LSW) - Remote | bravehealth | Illinois | $60k-63k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/bravehealth/ab023c9c-a17e-4409-b072-dded545e8a94) |
-| Licensed Clinical Social Worker (LCSW) - Remote | bravehealth | Illinois | $74k-82k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/bravehealth/7dc6563d-c1ec-47f0-9cf7-4dececb39ffb) |
-| Licensed Clinical Professional Counselor (LCPC) - Remote | bravehealth | Illinois | $74k-82k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/bravehealth/826df29f-6e30-4094-9b09-bb008645c627) |
-| Dental Hygienist | 42northdental | Wellesley, MA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/42northdental/jobs/4529410009) |
-| Dental Assistant | 42northdental | Brockton, MA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/42northdental/jobs/4529220009) |
-| Full Time Live-In Caregiver (Special Needs Experience Preferred) – North Dallas... | wellthy-care-network | United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/wellthy-care-network/jobs/8220963003) |
 <!-- JOBS_TABLE_END -->
 
 <details>
