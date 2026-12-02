@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>45,602</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>43,519</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 00:18 UTC</sub>
+<sub>Snapshot 2026-12-02 04:18 UTC</sub>
 
 </div>
 
@@ -50,22 +50,48 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**45,602 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 00:18 UTC.** Apply links go to the employer's career page or hiring system.
+**43,519 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Patient Coordinator | Community Clinic | Fayetteville, AR, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=102b6d5e-4045-46b7-a5d5-3dfdcf08d104&ccId=19000101_000001&jobId=635807&lang=en_US&source=CC2) |
-| Direct Support Professional / Caregiver | Dungarvin | Tacoma, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164667300) |
-| Direct Support Professional/Youth Caregiver - Part-Time | Dungarvin | Tacoma, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164667580) |
+| Physical Therapist (PT) Full-Time \*\*$2,000 Retention Bonus | USPhysicalTherapy2 | Everett, Washington, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017174736) |
+| Medical Imaging Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668289) |
+| Clinical Development Engineering Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668609) |
+| Direct Support Professional / Youth Caregiver | Dungarvin | Tacoma, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164667820) |
+| Direct Support Professional / Youth Caregiver | Dungarvin | Everett, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164668199) |
+| Direct Support Professional (DSP) / Caregiver Yacolt, WA | Dungarvin | Yacolt, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164668219) |
+| Registered Behavior Technician (RBT) | Finni Health | Chicago Heights, Illinois | $22-25/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/finni-health/1cca7fb7-9d01-47e3-94e2-18927bfb2260) |
+| Registered Behavior Technician (RBT) | Finni Health | Seal Beach, California | $24-27/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/finni-health/984e31e3-98eb-4b0f-b3fe-c936580f7a4e) |
+| Behavior Technician (RBT) | Finni Health | McEwen, Tennessee | $20-25/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/finni-health/b8c8b38f-b9bf-40b2-b57e-4af31eda2161) |
+| Surgical Physician Assistant Orthopedics / Urology | Nuvance Health Med Practice CT | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oFZ4Afw2) |
+| Surgical Physician Assistant Orthopedic / Urology | Nuvance Health Med Practice CT | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oEZ4Afw1) |
+| Inpatient Surgical Physician Assistant / Nurse Practitioner | Nuvance Health Med Practice CT | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oGEWAfwA) |
+| Supervisor Patient Access - Full Time | Danbury Hospital | New Milford, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oHX2Afw0) |
+| Advisor Clinical Quality Improvement - RN | Putnam Hospital Center | Putnam Valley, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/o8O7Afwn) |
+| Surgical Technologist | Vassar Brothers Medical Center | Poughkeepsie, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/ore1Afw0) |
+| Sterile Processing Equipment Technician 1 | Danbury Hospital | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/osK6AfwC) |
+| Sterile Processing Equipment Technician 1 | Danbury Hospital | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oRJ6Afw0) |
+| Paramedic - PRN - Day/Night - 8 & 12 - Norwalk | Norwalk Hospital Association | Norwalk, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/onO9BfwF) |
+| Occupational Therapist II | Western CT Home Care Inc | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oBz8AfwC) |
+| CT Technologist-Per Diem | Northern Dutchess Hospital | Rhinebeck, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/ofxZAfw5) |
+| Clinical Pharmacist 1 Per Diem | Norwalk Hospital Association | Norwalk, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oWx8AfwV) |
+| Cent Sterile Proc Technician | Vassar Brothers Medical Center | Poughkeepsie, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oj54AfwM) |
+| Med Tech I | Community First Medical Center | Chicago, IL |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699782) |
+| Behavioral Health Social Worker | Community First Medical Center | Chicago, IL |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702635) |
+| Clinical Psychologist (Los Angeles, CA, United States) | Intellect | Los Angeles, California, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/B0735AA588) |
+| Remote Hospice Triage RN PT Every Weekend, Sat & Sun 7:30a-6p CST | IntellaTriage | Tennessee, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/AEDE26C1B2) |
+| Remote Hospice Triage RN PT 4:30a-10a + rotating Sat & Sun 7:30a-4p CST | IntellaTriage | Alabama, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/92B928C1FA) |
+| Remote Hospice Triage RN PT 3:30p-9p + rotating Sat & Sun 9:30a-4p CST | IntellaTriage | Louisiana, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/85B86A9AA0) |
+| Hospice Aide | vitalcaringgroup | Elk City, Oklahoma, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4525168009) |
+| Patient Care Coordinator | urpt | Highlands Ranch, CO |  | 2026-12-01 | [Apply](https://yourfuture.urpt.com/job/5313314007/?gh_jid=5313314007) |
+| Licensed Therapist - Hybrid - $1,000 Sign-On Bonus | steadfasthealth | Shaker Heights, Ohio |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/steadfasthealth/jobs/5498578008) |
 | Caregiver | Allpro Staffnet | Mountain city, TN |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699581) |
 | Caregiver | Allpro Staffnet | Karns, TN |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699592) |
 | Full Time DSP - Lincoln | Katahdin Friends INC | Lincoln, ME |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3963675) |
 | OT- Occupational Therapist-Austin | Assessment Intervention Management | Austin, TX |  | 2026-12-01 | [Apply](https://assessment-intervention-management.breezy.hr/p/4bdf40763eff-ot-occupational-therapist-austin) |
 | OT- Occupational Therapist- San Antonio | Assessment Intervention Management | San Antonio, TX |  | 2026-12-01 | [Apply](https://assessment-intervention-management.breezy.hr/p/4ae6acf9f9fa-ot-occupational-therapist-san-antonio) |
 | OT- Occupational Therapist- Houston Metro Area | Assessment Intervention Management | Houston, TX |  | 2026-12-01 | [Apply](https://assessment-intervention-management.breezy.hr/p/0948a288f916-ot-occupational-therapist-houston-metro-area) |
-| Intake Therapist - Child | Detroit Wayne Integrated Health Network | Detroit, MI, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17aa709f-d22c-4d28-8c32-567d73bb7c5a&ccId=19000101_000001&jobId=650229&lang=en_US&source=CC2) |
-| Bilingual Medical Assistant II (English & Spanish) | Community Clinic | Rogers, AR, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=102b6d5e-4045-46b7-a5d5-3dfdcf08d104&ccId=19000101_000001&jobId=635713&lang=en_US&source=CC2) |
 | Occupational Therapist (OT) | wovencare | Pueblo, Colorado, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/wovencare/jobs/5498272008) |
 | Occupational Therapist - New Grad | wovencare | Colorado Springs, Colorado, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/wovencare/jobs/5498274008) |
 | Occupational Therapist - Experienced Clinician | wovencare | Pueblo, Colorado, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/wovencare/jobs/5498275008) |
@@ -73,7 +99,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Caregiver | welbehealth | San Jose, CA, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8965534002) |
 | Physical Therapist - PRN | urpt | Newton, NC |  | 2026-12-01 | [Apply](https://yourfuture.urpt.com/job/5313579007/?gh_jid=5313579007) |
 | Physical Therapist | urpt | Whitehall Commons, NC |  | 2026-12-01 | [Apply](https://yourfuture.urpt.com/job/5282036007/?gh_jid=5282036007) |
-| Physical Therapist | urpt | Tumwater, WA |  | 2026-12-01 | [Apply](https://yourfuture.urpt.com/job/5312068007/?gh_jid=5312068007) |
 | Medical Assistant - Mason, OH | tdg | Mason, OH |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/tdg/jobs/5296514007) |
 | Licensed Vocational Nurse | sonobello | CA - San Ramon |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonobello/jobs/5498468008) |
 | Wound Care Physician | skilledwoundcare | Oakland, CA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8221682003) |
@@ -86,17 +111,13 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Clinical Development Engineering Co-op | neptunemedical | Burlingame, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/neptunemedical/jobs/4759752005) |
 | Physical Therapist Assistant, PTA | inhometherapy | Chicago, IL |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/inhometherapy/jobs/5313457007) |
 | Credentialing Specialist | hellobackpack | Corporate - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/hellobackpack/jobs/4759779005) |
-| PRN Licensed Dental Hygienist | Appletreedental | Saint Paul, MN | $56-66/hr | 2026-12-01 | [Apply](https://jobs.lever.co/appletreedental/557efa22-b1bb-452f-8a17-b06c9884f90e) |
-| Licensed Dental Hygienist | Appletreedental | Saint Paul, MN | $56-66/hr | 2026-12-01 | [Apply](https://jobs.lever.co/appletreedental/e817d315-af2e-48cf-89d2-a5a4914eaff9) |
 | School-Based Therapist | effectiveschoolsolutions | Oxnard, CA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/effectiveschoolsolutions/jobs/4759783005) |
 | Sterile Processing Technician | ecpcareers | Des Peres, MO |  | 2026-12-01 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8967593002) |
 | Patient Coordinator Supervisor | ecpcareers | Tyler, TX |  | 2026-12-01 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8967795002) |
 | Optometric Technician - Training Provided! | ecpcareers | O'Fallon, MO |  | 2026-12-01 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8967562002) |
 | Patient Care Coordinator - Future Openings | earlymedical | US-Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/earlymedical/jobs/4529715009) |
-| Occupational Therapist | menta | Pekin, IL | $75k-78k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/menta/1da5a820-9505-40ad-b1ee-783ae617429d) |
 | Physical Therapist (PT) – PRN / Per Diem | USPhysicalTherapy2 | Sanford, North Carolina, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017167196) |
 | Physical Therapist (PT) Full-Time \*\*$2,000 Retention Bonus | USPhysicalTherapy2 | Everett, Washington, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017168426) |
-| Occupational Therapist (OT) Full-Time \*\*$2,000 Retention Bonus | USPhysicalTherapy2 | Everett, Washington, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017168506) |
 | Center-Based Board Certified Behavior Analyst (BCBA) | centriaautism | Arizona, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8730506002) |
 | Resident Assistant, Assisted Living | SpectrumRetirementCommunities | Palos Heights, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017167716) |
 | Wellness Nurse - Part-Time | SpectrumRetirementCommunities | Cary, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017170876) |
@@ -107,21 +128,14 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Radiologic Technologist - Full time Days | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017168066) |
 | Technologist Extender - Interventional Radiology (Entry Level) | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017168336) |
 | Supervising Physician (Neurology) | brigadehealth | Anaheim, CA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/brigadehealth/jobs/5498286008) |
-| Testing Clinical Psychologist | lifestance | Colorado Springs, CO | $115k-147k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/lifestance/ad02da53-8164-4992-b299-58c0ff19cb74) |
-| Testing Clinical Psychologist | lifestance | Fort Collins, CO | $115k-147k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/lifestance/50985a29-8427-453a-9f5a-3e684f5a7d43) |
-| Testing Clinical Psychologist | lifestance | Longmont, CO | $115k-147k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/lifestance/00917ab2-581a-45b5-a512-e5846c129eea) |
 | Clinical Pharmacist | belonghealth | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/belonghealth/jobs/6266893004) |
 | Social Worker, MSW - Home Health | bayada | Greenville, SC 29607 / 34.820908452 / -82.334834424 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967763002) |
 | Physical Therapist | bayada | Voorhees, NJ 08043 / 39.84875245 / -74.965695627 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967755002) |
 | Physical Therapist | bayada | Moorestown, NJ 08057 / 39.971850885 / -74.947387747 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967764002) |
 | Coder - Health Information Management - Full Time (40 hours/week) | KittitasValleyHealthcare | Ellensburg, WA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000164647604) |
-| Direct Support Professional (DSP) | Dungarvin | Mankato, MN, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164651488) |
 | ABA Therapist | tellos | Anderson | $22-28/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/tellos/5a09696a-aaf8-4f5d-8f68-763bb42e86dd) |
 | Registered Behavior Technician (RBT) / Certification Required | tellos | Anderson | $22-28/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/tellos/651070ec-a188-4e3c-8a03-7112eaddd61d) |
 | Lead Facilities Technician, Sterile Compounding | Hims & Hers | New Albany, Ohio |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/hims-and-hers/c9b8effd-cf70-4413-85bf-615b407854cd) |
-| Behavior Technician (RBT)- Paid Training! | Finni Health | Las Cruces, New Mexico | $20/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/finni-health/5afc86d7-5717-4abe-b4d7-b722c15f262b) |
-| Behavior Technician (BT) | Finni Health | Brambleton, Virginia | $20-23/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/finni-health/83b956ec-6e8f-4ae6-b576-4fab716abbee) |
-| Registered Behavior Technician (RBT) | Finni Health | Brookline, New Hampshire | $27-30/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/finni-health/e812616f-efd6-4578-a7c2-13afce1d6a67) |
 | Veterinarian Medical Director / Equity Available | Alliance Animal Health | Palmdale, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000164643539) |
 | Regional Veterinarian Medical Director - Los Angeles | Alliance Animal Health | Pasadena, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000164644539) |
 | Veterinarian Owner/Medical Director | Alliance Animal Health | Trumbull, CT, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000164642602) |
@@ -190,21 +204,7 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Medical Office Assistant - Poughkeepsie, NY | Northwell Health | Poughkeepsie, Dutchess, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205344) |
 | Sonographer/Ultrasound Technologist: Vascular $70hr - FlexStaff | Northwell Health | Rhinebeck, Dutchess, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205343) |
 | Forensic Pathology Technician | City of New York | New York City, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148726) |
-| Physician Assistant | North Texas Orthopedics and Spine Center | Grapevine, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672092) |
-| Caregiver | Allpro Staffnet | Liberty, TN |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697351) |
-| Medical Assistant | Spero Health | Springfield, MA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696244) |
-| Medical Assistant | Spero Health | Lafayette, IN |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696902) |
-| Rehab Patient Access Rep (Onsite) | Resurgens Orthopaedics | Atlanta, GA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4675620) |
-| Radiology Technologist I | Resurgens Orthopaedics | Johns Creek, GA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4684720) |
-| Medical Assistant | Resurgens Orthopaedics | Johns Creek, GA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4500539) |
-| Direct Support Staff | TWG Investments LLC | Denton, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696745) |
-| Behavioral Health Technician | TWG Investments LLC | Seguin, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696772) |
-| Behavioral Health Technician | TWG Investments LLC | La Marque, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696803) |
-| Physical Therapist | Dover Health | COLLINSVILLE, IL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697675) |
-| Medical Assistant | Balance Health | Everett, WA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696643) |
-| Medical Assistant | Balance Health | Santa Monica, CA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699089) |
-| Behavioral Health Clinician - MDFT | UCFS Healthcare | Norwich, CT |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3917759) |
-| Behavioral Health Clinician - MDFT | UCFS Healthcare | Norwich, CT |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698166) |
+| Midwife for Northern Dutchess | Nuvance Health Med Practice PC | Rhinebeck, NY, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/nuvance/job/o908AfwB) |
 <!-- JOBS_TABLE_END -->
 
 <details>
