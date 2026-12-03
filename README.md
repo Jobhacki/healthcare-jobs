@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>46,757</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>46,709</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 08:19 UTC</sub>
+<sub>Snapshot 2026-12-03 12:19 UTC</sub>
 
 </div>
 
@@ -50,16 +50,37 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**46,757 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 08:19 UTC.** Apply links go to the employer's career page or hiring system.
+**46,709 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 12:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Medical Assistant | Northwell Health | Poughkeepsie, Dutchess, United States |  | 2026-12-03 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203766) |
+| Medical Assistant | Northwell Health | Poughkeepsie, Dutchess, United States |  | 2026-12-03 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203773) |
+| Med Tech-Avamere Newberg | Avamere Skilled Advisors, LLC | Newberg, Oregon, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/2015B22386) |
+| Med Tech-Avamere Hillsboro | Avamere Skilled Advisors, LLC | Hillsboro, Oregon, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/4369C245C4) |
+| Caregiver-Assisted Living - Avamere Hillsboro | Avamere Skilled Advisors, LLC | Hillsboro, Oregon, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/7FD6DE9AFC) |
+| Therapist - Crime Victims Assistance Bureau | City of New York | New York City, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017210511) |
+| Clinical Supervisor | City of New York | Bronx, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017210631) |
+| Therapist (Spanish), Crime Victims Assistance Bureau | City of New York | New York City, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017210766) |
 | Dental Assistant Lead | SaludFamilyHealthCenters | Estes Park, CO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164948609) |
 | Respiratory Care Practitioner Float - Full Time Days | Northwestern Memorial Healthcare | McHenry, IL, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164917030) |
 | Respiratory Care Practitioner Float - Full Time Nights | Northwestern Memorial Healthcare | McHenry, IL, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164917379) |
 | Medical Assistant - Urology Clinic | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017205646) |
 | Medical Assistant - Urology Clinic | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017205746) |
+| RN - Multispecialty Clinic - Coppell | UT Southwestern Medical Center | Grapevine, TX, US |  | 2026-12-02 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=989443&lang=en) |
+| RN - Primary Care @Coppell Clinic | UT Southwestern Medical Center | Grapevine, TX, US |  | 2026-12-02 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=982255&lang=en) |
+| Certified Medical Assistant, Coppell/Las Colinas - Urology | UT Southwestern Medical Center | TX, US |  | 2026-12-02 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000L2&lang=en) |
+| Autism Clinical Coordinator | Commonwealth of Massachusetts | Boston, MA, US |  | 2026-12-02 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007MK&lang=en) |
+| Patient Care Technician (Local) $30/hour - FlexStaff | Northwell Health | Poughkeepsie, Dutchess, United States |  | 2026-12-02 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205567) |
+| Senior Supervising Clinician | Sanctuary For Families Inc. | New York, NY |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677680) |
+| Senior Crisis Intervention Specialist | Sanctuary For Families Inc. | New York, NY |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704158) |
+| Direct Support Professional Supervisor | NCC Solutions, Inc | North Royalton, OH |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2295146) |
+| DIRECTOR OF CHILDREN OUTPATIENT SERVICES (PCCF) | PBHG | Toms River - Hyers St, Toms River, NJ, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a634a6cf-1a45-41aa-862b-d8f9f6c0a1b4&ccId=19000101_000001&jobId=943767&lang=en_US&source=CC2) |
+| Pharmacy Tech | UBC | Creve Coeur, MO, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a158e395-baec-4e08-8f75-7d0702e34f73&ccId=19000101_000001&jobId=595874&lang=en_US&source=CC2) |
+| Intake Behavioral Healthcare Specialist / Mental Health Tech (FT, NOC) | Aurora Behavioral Charter Oak | Covina, California, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/7A46549B21) |
+| Behavioral Healthcare Specialist / Mental Health Tech (FT, All Shifts) | Aurora Behavioral Charter Oak | Covina, California, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/371282D708) |
+| Part-Time Speech Language Pathologist - Pediatric Clinic | Amazing Care Pediatric Outpatient Therapy | Colorado Springs, Colorado, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/C222020A3D) |
 | Patient Access Representative Substance Abuse Treatment | BAART Programs | Fresno, CA, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/baart-programs/job/oVZaBfwp) |
 | Senior Dispensary Pharmacy Tech | Ayr Wellness | Glen Allen (Short Pump), VA, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/ayrwellness/job/o78aBfwK) |
 | Patient Advocate Team Lead (Part-Time) | Ayr Wellness | Jacksonville, FL, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/ayrwellness/job/orBaBfwx) |
@@ -70,20 +91,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | PATIENT COORDINATOR | Georgia Urology PA | Fayetteville, GA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4532050) |
 | MEDICAL ASSISTANT | Georgia Urology PA | Gainesville, GA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685723) |
 | Clinic Referral Coordinator | Georgia Urology PA | Gainesville, GA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697269) |
-| Pharmacy Tech | UBC | Creve Coeur, MO, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=90ee0c52-4563-4bbb-a44d-0a6cd6964c61&ccId=19000101_000001&jobId=595874&lang=en_US&source=CC2) |
-| Weekend Warrior Aide/CNA | AdvisaCare | Lansing, Michigan, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/B061C11A83) |
-| Speech Language Pathologist- Part-time/PRN | AdvisaCare | Lansing, Michigan, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/8B9DC351AC) |
-| Physical Therapist | AdvisaCare | Lansing, Michigan, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/7904A2A89E) |
-| Personal Care Attendant | AdvantageCare Home Health | Gilmer, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/57B35DBD7B) |
-| Personal Care Attendant | AdvantageCare Home Health | Longview, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/E71D8F8B85) |
-| Direct Support Professional 1:1 | Access Services | Levittown, Pennsylvania, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/4444C846BC) |
-| Direct Support Professional 1:1 | Access Services | Glenside, Pennsylvania, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/E855152855) |
-| Direct Support Professional 1:1 | Access Services | Harleysville, Pennsylvania, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/D31ADED887) |
-| Certified Nursing Assistant (CNA) - Private Duty Nursing | Amazing Care Home Health Services | Aurora, Colorado, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/199C7A57C6) |
-| Care Navigator- Licensed Nurse - Remote - PST Time Zone - Oregon License Requir... | vivo-care | Remote |  | 2026-12-02 | [Apply](https://jobs.lever.co/vivo-care/d187f579-a892-438a-a834-d0b07fdde0bd) |
-| Care Navigator- Licensed Nurse - Remote - EST Time Zone - New York AND Compact... | vivo-care | Remote |  | 2026-12-02 | [Apply](https://jobs.lever.co/vivo-care/78a3a17f-b7e6-46c5-a6a4-8f27f0502b5b) |
-| Care Navigator- Licensed Nurse - Remote - EST Time Zone - Michigan AND Compact... | vivo-care | Remote |  | 2026-12-02 | [Apply](https://jobs.lever.co/vivo-care/96ffa53d-2311-4a04-bc13-27e9d3cddc8c) |
-| Orthodontic Dental Assistant | Vitana Pediatric & Orthodontic Partners | Coral Springs, FL | $17-24/hr | 2026-12-02 | [Apply](https://jobs.lever.co/vitana-pediatric/08f7342a-2124-4bbc-a0ec-29563b2f5103) |
 | Patient Access Rep Full Time Days | Torrance Memorial Medical Center | Torrance, CA, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/torrancememorialjobs/job/osS8AfwM) |
 | Associate Director-Speech Language Pathology (Remote) | American Specialty Health Incorporated | United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/ashcompanies/job/onDaBfwv) |
 | Medical Assistant-Open Access | U. S. Digestive Health | Wyomissing, PA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704043) |
@@ -176,6 +183,8 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Medical Director | lakefrontbiotherapeuticsinc | San Francisco, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/lakefrontbiotherapeuticsinc/jobs/4523787009) |
 | CNA - Certified Nursing Assistant | TheracareINC | Plymouth, IN, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164839172) |
 | Occupational Therapist / Outpatient Clinic Coordinator – Pediatrics | TheracareINC | Osceola, IN, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164843339) |
+| Physical Therapist - Sign-On Bonus Eligible | fusionjobs | Pelham, NH |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fusionjobs/jobs/4733313006) |
+| Physical Therapist Assistant | fusionjobs | Hudson, NH |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fusionjobs/jobs/4733467006) |
 | Patient Coordinator | elitedentalpartnersllc | Marmora, New Jersey, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5312432007) |
 | Optometric Technician | ecpcareers | Cincinnati, OH |  | 2026-12-02 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8969000002) |
 | Optical Technician / Optician | ecpcareers | Cincinnati, OH |  | 2026-12-02 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8969007002) |
@@ -196,15 +205,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Field Clinical Representative - Lima, OH | inspiremedicalsystemsinc | Lima, OH |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/inspiremedicalsystemsinc/jobs/5496923008?gh_jid=5496923008) |
 | Licensed Optician - Part Time | National Vision | Columbus, OH, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000164809451) |
 | Dental Assistant / Hygiene Assistant | hellotend | Atlanta, GA |  | 2026-12-02 | [Apply](https://app.careerpuck.com/job-board/tend/job/5314202007?gh_jid=5314202007) |
-| Personal Care Specialist (Part Time), RISE Quincy | greenthumbindustries | Quincy, Illinois, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8430217) |
-| Personal Care Specialist (Part Time), Nellis | greenthumbindustries | Las Vegas, Nevada, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8429582) |
-| MRI Technologist - International Deployments | InternationalSOSGovernmentMedicalServices | Houston, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000164815189) |
-| Dental Assistant | elitedentalpartnersllc | Des Plaines, Illinois, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5311970007) |
-| Pharmacist - Full Time | curaleaf | 240 Buckland St Manchester, CT |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/curaleaf/jobs/8968649002) |
-| Therapist - Crime Victims Assistance Bureau | City of New York | New York City, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017183536) |
-| Clinical Supervisor | City of New York | Bronx, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017184646) |
-| PCA- Weekender | AsburyCommunities | Mechanicsburg, PA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AsburyCommunities/744000164791859) |
-| Behavior Technician (BT/RBT) | Finni Health | Miller Place, New York | $22-25/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/finni-health/e1a1e66e-5626-425e-8d4e-f9f4929a4077) |
 <!-- JOBS_TABLE_END -->
 
 <details>
