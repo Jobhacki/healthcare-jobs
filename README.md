@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>51,261</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>48,993</h3><sub>open healthcare jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 12:20 UTC</sub>
+<sub>Snapshot 2026-12-04 16:18 UTC</sub>
 
 </div>
 
@@ -50,23 +50,56 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 
 ## Open jobs
 
-**51,261 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 12:20 UTC.** Apply links go to the employer's career page or hiring system.
+**48,993 open healthcare jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 16:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Medical Assistant I | Community Clinic | Springdale, AR, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=102b6d5e-4045-46b7-a5d5-3dfdcf08d104&ccId=19000101_000001&jobId=635986&lang=en_US&source=CC2) |
+| Clinic Care Coordinator | Appletreedental | Mounds View. MN | $19-21/hr | 2026-12-04 | [Apply](https://jobs.lever.co/appletreedental/90e8a5ab-55c1-4ab7-ade3-5bdb846c2420) |
+| Part Time Child Caregiver (Autism Experience Preferred) – Sammamish, WA | wellthy-care-network | United States |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/wellthy-care-network/jobs/8225489003) |
+| Physical Therapist PT | vitalcaringgroup | Melbourne, Florida, United States |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4532525009) |
+| Physical Therapist - Tucson Orthopaedic Institute | urpt | Oro Valley, AZ |  | 2026-12-04 | [Apply](https://yourfuture.urpt.com/job/5316898007/?gh_jid=5316898007) |
+| Physical Therapist - Clinic Director | urpt | Littleton - Southpark, CO |  | 2026-12-04 | [Apply](https://yourfuture.urpt.com/job/5313485007/?gh_jid=5313485007) |
+| Physical Therapist Assistant | urpt | Spartanburg, SC |  | 2026-12-04 | [Apply](https://yourfuture.urpt.com/job/5317093007/?gh_jid=5317093007) |
+| Occupational Therapist- Outpatient | USPhysicalTherapy2 | Nassau County, NY, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017247962) |
+| Registered Vascular Technologist | metroveincenters | Macomb, MI |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/metroveincenters/jobs/4534321009) |
+| Registered Vascular Technologist | metroveincenters | Royal Oak, MI |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/metroveincenters/jobs/4534353009) |
+| Medical Records Designee/Nurse Scheduler | TheracareINC | Columbia City, IN, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000165236200) |
+| Clinical Supervisor - Surgical Services - Operating Room/PACU - Evening (3P-11P... | luminishealth | Lanham, MD |  | 2026-12-04 | [Apply](https://boards.greenhouse.io/luminishealth/jobs/5494468008?gh_jid=5494468008) |
+| Patient Service Representative- Primary Care Lakeview Full Time Days | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165229509) |
+| Clinical Pharmacist-Ambulatory Primary Care (Old Irving Park), Full-time Days | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165234845) |
+| Rehab Tech/Admin Specialist - Lakeview Part time 32 hrs week | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165234514) |
+| Critical Care Unit Nursing Assistant - Full-Time Days - Gaylord, MI | Munson Healthcare | Gaylord, Michigan, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017243136) |
+| Munson Medical Center Home for the Holidays | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017244266) |
+| Medical Assistant - Primary Care | Munson Healthcare | Cadillac, Michigan, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017245006) |
+| Personal Care Specialist (Part Time), Bloom Wellness (Bradford) | greenthumbindustries | Normal, Illinois, United States |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8437921) |
+| Personal Care Specialist (Part Time) | greenthumbindustries | Hagerstown, Maryland, United States |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8438659) |
+| Occupational Therapist | fusionjobs | Sudbury, MA |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/fusionjobs/jobs/4733844006) |
+| Medical Support Assistant | InternationalSOSGovernmentMedicalServices | Hampton, VA, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000165263203) |
+| Licensed School-Based Clinician (K-8, LAC/LPC, LSW/LCSW, LAMFT/LMFT) | effectiveschoolsolutions | Newark, NJ |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/effectiveschoolsolutions/jobs/4760791005) |
+| Health Information Specialist I | datavant2 | Toledo, OH |  | 2026-12-04 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5499095008) |
+| Health Information Specialist I | datavant2 | Key West, FL |  | 2026-12-04 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5499070008) |
+| Health Information Specialist I | datavant2 | Birmingham, AL |  | 2026-12-04 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494865008) |
+| Licensed Practical Nurse - Home Health | bayada | Magnolia, DE 19962 / 39.07231038 / -75.502605412 |  | 2026-12-04 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8972170002) |
+| Licensed Practical Nurse - Home Health | bayada | Harrington, DE 19952 / 38.922753564 / -75.5797674 |  | 2026-12-04 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8972208002) |
+| Home Health Occupational Therapist | bayada | Newton, MA 02458 / 42.355174316 / -71.190057069 |  | 2026-12-04 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8971578002) |
+| Registered Behavior Technician (RBT) | Finni Health | Newport News, Virginia | $26/hr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/finni-health/41c3ebcf-2ff5-4a61-9bc6-9575117028dc) |
+| Endodontic Dental Assistant | 42northdental | Mansfield, MA |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/42northdental/jobs/4533013009) |
 | Patient & Customer Experience Specialist | Northwell Health | Glen Cove, Nassau, United States |  | 2026-12-04 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/200622) |
-| ECM Patient Navigator | OLE Health | West Sacramento, West Sacramento, CA, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0339e0a5-23e7-48a3-b27c-5bca43014498&ccId=19000101_000001&jobId=600151&lang=en_US&source=CC2) |
 | Health Assistant II | Harvard University | Cambridge, MA, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017240416) |
 | Junior Public Health Nurse, Bureau of School Health | City of New York | Long Island City, NY, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241513) |
 | Public Health Nurse, Bureau of School Health | City of New York | Long Island City, NY, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241766) |
 | Case Manager | City of New York | Long Island City, NY, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241846) |
 | Direct Support Professional (DSP) | allinc | Gardner, Massachusetts |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/allinc/jobs/8972051002) |
-| Physical Therapist IHR - Old Irving Park Casual Days | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165142869) |
-| Medical Imaging Assistant - Part Time Day shift | Northwestern Memorial Healthcare | Huntley, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165142984) |
-| Pharmacy Tech - Casual PRN Variable shifts | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165160259) |
 | Direct Support Professional / Caregiver - Float Staff | Dungarvin | Portland, OR, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000165144278) |
 | Behavior Therapist | annaautismcare | Weston | $24-26/hr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/annaautismcare/f6f9cefa-c2b1-4a67-9dd3-9a6fba4cceed) |
+| Speciality Pharmacist - Infusion Suites | InfuCare Rx | Aston, PA, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a3f5ce2-c4d8-470d-91ac-d9193526ba9f&ccId=19000101_000001&jobId=573479&lang=en_US&source=CC2) |
+| School-Based Therapist | Best Point | Best Point, Cincinnati, OH, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=114e0d58-be8c-4d07-86fc-690d4925484d&ccId=19000101_000001&jobId=569309&lang=en_US&source=CC2) |
+| Medical Assistant/Lab Tech | Community Clinic | Siloam Springs, AR, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=102b6d5e-4045-46b7-a5d5-3dfdcf08d104&ccId=19000101_000001&jobId=635895&lang=en_US&source=CC2) |
+| Med Tech (Part-Time)(2nd and 3rd Shift) - Northlake House | Navion Senior Solutions | Charlotte, North Carolina, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/B285C4C008) |
+| Med Tech (Full-Time)(2nd and 3rd Shift) - Northlake House | Navion Senior Solutions | Charlotte, North Carolina, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/F53CC7F3E2) |
+| Med Tech (2nd Shift)(Every Other Weekend) - Navion of Shelby | Navion Senior Solutions | Shelby, North Carolina, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/062B20B574) |
 | Patient Services Rep Lead (Mon-Fri, 12pm-9pm) - Texas Behavioral Health Center | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-03 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=983052&lang=en) |
 | Patient Services Rep Lead (Part-Time Weekends, 9am-9pm) - Texas Behavioral Heal... | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-03 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=983051&lang=en) |
 | Patient Services Representative (M-F, 12pm-9pm) - Texas Behavioral Health Center | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-03 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=982645&lang=en) |
@@ -78,20 +111,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Clinical Laboratory Associate 1 | Hologic | San Diego, CA, United States |  | 2026-12-03 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12850) |
 | Clinical Pathology Coordinator | Hologic | San Diego, CA, United States |  | 2026-12-03 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12802) |
 | Associate Principal, Architect - Healthcare | Arcadis | Miami, FL, United States |  | 2026-12-03 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46379) |
-| Registered Dental Hygienist | Jefferson Dental & Orthodontics | Houston, TX, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b495c35-98af-49e5-a23b-9bc359679ec6&ccId=19000101_000001&jobId=564246&lang=en_US&source=CC2) |
-| Dental Associate | Jefferson Dental & Orthodontics | Houston, TX, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b495c35-98af-49e5-a23b-9bc359679ec6&ccId=19000101_000001&jobId=564282&lang=en_US&source=CC2) |
-| Dental Assistant (Flint) | Dental Dreams | Flint, MI, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=057a139b-6aeb-401d-a4b5-72c6ce0c8831&ccId=19000101_000001&jobId=586089&lang=en_US&source=CC2) |
-| Medical Assistant I - Solano County | OLE Health | West Fairfield, Fairfield, CA, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0339e0a5-23e7-48a3-b27c-5bca43014498&ccId=19000101_000001&jobId=600082&lang=en_US&source=CC2) |
-| Clinical Counselor Residential Services | ADP employer 028d824e | CRW, New York, NY, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=028d824e-00ea-4d78-9af5-c7a7236b4260&ccId=19000101_000001&jobId=581360&lang=en_US&source=CC2) |
-| Specimen Collector Phlebotomist - 1973 | Millennium Health | Louisville, Kentucky, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/B117A20967) |
-| Specimen Collector Phlebotomist - 1969 | Millennium Health | London, Kentucky, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/640128CE15) |
-| Specimen Collector Phlebotomist - 1967 | Millennium Health | Fort Wayne, Indiana, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/E80CE905A0) |
-| Physical Therapist | lunaphysicaltherapy | Irvine, CA | $75-82/hr | 2026-12-03 | [Apply](https://jobs.lever.co/lunaphysicaltherapy/b0748e15-b978-4745-a31f-d1e5024c441c) |
-| Physical Therapist | lunaphysicaltherapy | Carlsbad, CA | $70-77/hr | 2026-12-03 | [Apply](https://jobs.lever.co/lunaphysicaltherapy/aa9c83ff-d769-4f4d-9176-9c09e4c1510c) |
-| Physical Therapist | lunaphysicaltherapy | Los Angeles, CA | $75-82/hr | 2026-12-03 | [Apply](https://jobs.lever.co/lunaphysicaltherapy/375dd924-cd88-45e4-8401-23e4eabb7923) |
-| Testing Clinical Psychologist PsyD, PHD for - Outpatient | lifestance | Riverton, UT | $110k-153.001k/yr | 2026-12-03 | [Apply](https://jobs.lever.co/lifestance/5da17262-0ff6-46f4-a9f9-d1d692fd07ce) |
-| Resident and Fellowship trained Psychiatrists - Outpatient | lifestance | Lehi, UT | $300k-375k/yr | 2026-12-03 | [Apply](https://jobs.lever.co/lifestance/727cca9c-1e28-4f1c-b058-6290d1c709e4) |
-| Licensed Mental Health Therapist (LMFT, LCSW, LPCC) | lifestance | San Francisco, CA |  | 2026-12-03 | [Apply](https://jobs.lever.co/lifestance/bd22a70a-c6ce-4563-85d4-39ba870a6fd6) |
 | Medical Assistant | Michigan Institute of Urology | Utica, MI |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708315) |
 | Nurse Manager, Clinical Review & DME - Hybrid | J&B Medical Supply Co Inc | Wixom, MI |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707695) |
 | Behavioral Health Technician PM's | NORTHSTAR BEHAVIORAL HEALTH NETWORK LLC | Wyoming, MN |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709349) |
@@ -114,9 +133,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Ultrasound Tech - Part Time & PRN - Wolf River | westcancercenter | Germantown, TN |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/westcancercenter/jobs/8971832002) |
 | Caregiver (Hemet, CA Area) | welbehealth | Riverside, CA, USA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8971574002) |
 | Clinical Branch Director - Hospice | vitalcaringgroup | Flowood, Mississippi, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4531030009) |
-| Physical Therapist - Panorama Physical Therapy | urpt | Littleton, CO |  | 2026-12-03 | [Apply](https://yourfuture.urpt.com/job/5316483007/?gh_jid=5316483007) |
-| Physical Therapist - Desert Orthopaedic Center | urpt | Las Vegas, NV |  | 2026-12-03 | [Apply](https://yourfuture.urpt.com/job/5316443007/?gh_jid=5316443007) |
-| Physical Therapist - Cape Fear Valley Health | urpt | Fayetteville, NC |  | 2026-12-03 | [Apply](https://yourfuture.urpt.com/job/5316461007/?gh_jid=5316461007) |
 | Licensed Practical Nurse | sonobello | AL - Mobile |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/sonobello/jobs/5501794008) |
 | Wound Care Physician | skilledwoundcare | Philadelphia, PA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223890003) |
 | Wound Care Physician | skilledwoundcare | Cleveland, OH |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223860003) |
@@ -135,7 +151,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Patient Coordinator | natera | US Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6270328004) |
 | Patient Safety Attendant | luminishealth | Annapolis, MD |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/luminishealth/jobs/5483878008?gh_jid=5483878008) |
 | Patient Safety Attendant | luminishealth | Annapolis, MD |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/luminishealth/jobs/5483954008?gh_jid=5483954008) |
-| MRI Technologist I - Outpatient | luminishealth | Odenton, MD; Annapolis, MD; Bowie, MD |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/luminishealth/jobs/5487056008?gh_jid=5487056008) |
 | Senior Medical Director, CARVYKTI | legendcareers | United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4760389005) |
 | Dental Assistant | SaludFamilyHealthCenters | Fort Morgan, CO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165136569) |
 | Certified Medical Assistant/Clinical Care Coordinator - (Bolingbrook, IL) | jobsatphamily | Bolingbrook, IL |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/jobsatphamily/jobs/5501422008) |
@@ -144,9 +159,6 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Patient Engagement Associate II | imaginepediatrics | United States (Remote) |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/imaginepediatrics/jobs/4760079005) |
 | Community Health Worker, Patient Engagement | imaginepediatrics | South New Jersey (Remote with travel) |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/imaginepediatrics/jobs/4760052005) |
 | Community Health Worker, Patient Engagement | imaginepediatrics | Charlotte, North Carolina (Remote with travel) |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/imaginepediatrics/jobs/4760055005) |
-| Medical Business Associate - Cowell Family Cancer Center/Gynecologic Oncology | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017230936) |
-| Medical Assistant - Cowell Family Cancer Center/Gynecologic Oncology | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017231056) |
-| Radiologic Technologist Multi Modality | Munson Healthcare | Gaylord, Michigan, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017232536) |
 | Medical Assistant II - Cosmetics/Dermatology - Brookhaven/Snellville, GA | georgiadermatology | Brookhaven/Snellville, GA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/georgiadermatology/jobs/5316324007) |
 | Patient Access Advocate, Part-time Mid Shift | IntuitiveHealth1 | Carmel, IN, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017234556) |
 | Patient Access Advocate Part Time Midshift | IntuitiveHealth1 | Fishers, IN, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017234706) |
@@ -158,13 +170,9 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Direct Support Professional | Dungarvin | Norman, OK, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000165124799) |
 | Outpatient Certified Nurse Midwife (CNM) (Full-Time) | dianahealth94 | Allen, TX, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/dianahealth94/jobs/5489866008) |
 | Outpatient Certified Nurse Midwife (CNM) (Full-Time) | dianahealth94 | Smyrna, TN, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/dianahealth94/jobs/5501731008) |
-| Health Information Specialist I | datavant2 | Auburn, WA 98001 |  | 2026-12-03 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5497746008) |
 | Clinical Director / LMFT, LCSW, Clinical Psychologist | crestwoodcareers | San Luis Obispo, California, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8224029003) |
 | Collaborating Family Medicine Physician - South Carolina | sprinter-health | Charleston, SC | $1,400-5,600/mo | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sprinter-health/36ca7d55-5e38-46d3-b219-0c90257e276a) |
 | Collaborating Family Medicine Physician - Virginia | sprinter-health | Richmond, VA | $1,400-5,600/mo | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sprinter-health/a7ff2329-40b0-4bfa-9310-01788652fb61) |
-| Clinical Educator (RN) | bayada | Wilmington, DE 19805 / 39.743586198 / -75.580892813 |  | 2026-12-03 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8970635002) |
-| Adult Home Care Physical Therapist (PT) | bayada | Wayne, NJ 07470 / 40.947894537 / -74.244896594 |  | 2026-12-03 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8971573002) |
-| Adult Home Care Occupational Therapist (OT) | bayada | Cranford, NJ 07016 / 40.655425996 / -74.304497587 |  | 2026-12-03 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8971563002) |
 | Emergency Veterinarian Medical Director | Alliance Animal Health | Yorktown, VA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000165138135) |
 | Patient Care Representative | 42northdental | Wellesley, MA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/42northdental/jobs/4533123009) |
 | Patient Care Representative | 42northdental | Derry, NH |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/42northdental/jobs/4533151009) |
@@ -193,18 +201,10 @@ Explore clinical, caregiving, and medical office roles in this fresh slice of jo
 | Certified Nursing Assistant (CNA) - Assisted Living AM Part Time | SeniorLifestyle1 | Lincolnwood, IL, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000165097479) |
 | Dental Assistant Lead | SaludFamilyHealthCenters | Estes Park, CO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165108700) |
 | Personal Care Specialist (Part Time) | greenthumbindustries | Peoria, Illinois, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8415380) |
-| Personal Care Specialist (Full Time) | greenthumbindustries | Whitehall, Ohio, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8384266) |
 | Optometric Technician - Medical Assistant - Part Time | National Vision | Reynoldsburg, OH, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000165107557) |
 | Physical Therapist Assistant | fusionjobs | White River Junction, VT |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/fusionjobs/jobs/4733723006) |
 | Therapist - NJ, PA, KY, IN (Full-time, W2) | familywell | Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/familywell/jobs/5500944008) |
 | Pediatric Speech Therapist- Schoolage | familyofkidz | Nassau County, NY |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/familyofkidz/jobs/5316127007) |
-| PER DIEM - School-Based Mental Health Clinician | effectiveschoolsolutions | Harrisburg, PA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/effectiveschoolsolutions/jobs/4760419005) |
-| Optometric Technician - Part Time, Training Provided! | ecpcareers | Saint Louis, MO |  | 2026-12-03 | [Apply](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8970805002) |
-| NC Remote Mental Health Therapist | meetmarvin | NC | $60-80/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/meetmarvin/26ceb337-8d40-40f6-ac44-244cc51abca2) |
-| Pediatric Medical Assistant | bluebirdkidshealth | Coconut Creek, FL |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/bluebirdkidshealth/jobs/5500311008) |
-| GNA | AsburyCommunities | Solomons, MD, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AsburyCommunities/744000165087645) |
-| Rheumatology Physician — Outpatient Clinic | akidolabs | Pomona, California |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/akidolabs/jobs/4731413006) |
-| Endocrinology Physician — Outpatient Clinic | akidolabs | Pomona, California |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/akidolabs/jobs/4733793006) |
 <!-- JOBS_TABLE_END -->
 
 <details>
